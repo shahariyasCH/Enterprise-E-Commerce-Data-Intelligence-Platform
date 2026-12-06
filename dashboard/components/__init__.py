@@ -1,0 +1,1 @@
+"""Dashboard modular section components."""

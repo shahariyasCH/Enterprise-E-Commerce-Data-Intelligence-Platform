@@ -1,0 +1,241 @@
+customer_id,customer_name,email,segment,region,signup_date
+CUST-1001,Olivia Singh,olivia.singh.1@example-retail.com,Regular,Asia Pacific,2024-01-25
+CUST-1002,Liam Al-Mansoor,liam.al-mansoor.2@example-retail.com,Enterprise,Asia Pacific,2025-02-11
+CUST-1003,Sophia Hernandez,sophia.hernandez.3@example-retail.com,Regular,Middle East & Africa,2024-10-07
+CUST-1004,Noah Rodriguez,noah.rodriguez.4@example-retail.com,Regular,North America,2024-12-08
+CUST-1005,Emma Brown,emma.brown.5@example-retail.com,New,Europe,2024-12-04
+CUST-1006,Ethan Lee,ethan.lee.6@example-retail.com,Regular,Asia Pacific,2024-08-02
+CUST-1007,Ava Johnson,ava.johnson.7@example-retail.com,Regular,North America,2025-03-10
+CUST-1008,Mateo Okafor,mateo.okafor.8@example-retail.com,Regular,Asia Pacific,2023-02-27
+CUST-1009,Isabella Silva,isabella.silva.9@example-retail.com,Regular,Asia Pacific,2023-03-03
+CUST-1010,Lucas Clark,lucas.clark.10@example-retail.com,Regular,Latin America,2025-05-23
+CUST-1011,Mia Kim,mia.kim.11@example-retail.com,Regular,North America,2024-03-24
+CUST-1012,Kenji Sato,kenji.sato.12@example-retail.com,Regular,North America,2023-02-09
+CUST-1013,Chloe Wright,chloe.wright.13@example-retail.com,New,Asia Pacific,2024-01-05
+CUST-1014,Zara Williams,zara.williams.14@example-retail.com,Regular,Europe,2023-10-21
+CUST-1015,Daniel Garcia,daniel.garcia.15@example-retail.com,VIP,North America,2024-09-09
+CUST-1016,Priya Martin,priya.martin.16@example-retail.com,Regular,North America,2024-03-04
+CUST-1017,Henrik Evans,henrik.evans.17@example-retail.com,New,Europe,2024-07-20
+CUST-1018,Fatima Muller,fatima.muller.18@example-retail.com,New,North America,2024-09-22
+CUST-1019,Benjamin Anderson,benjamin.anderson.19@example-retail.com,Regular,Asia Pacific,2025-03-19
+CUST-1020,Elena Kowalski,elena.kowalski.20@example-retail.com,VIP,Asia Pacific,2023-09-17
+CUST-1021,Marcus Chen,marcus.chen.21@example-retail.com,Enterprise,North America,2024-12-18
+CUST-1022,Hannah Tanaka,hannah.tanaka.22@example-retail.com,Regular,Asia Pacific,2024-12-09
+CUST-1023,Leo Thompson,leo.thompson.23@example-retail.com,Regular,Asia Pacific,2024-03-31
+CUST-1024,Aarav Patel,aarav.patel.24@example-retail.com,VIP,North America,2024-05-26
+CUST-1025,Olivia Singh,olivia.singh.25@example-retail.com,Regular,Asia Pacific,2025-02-08
+CUST-1026,Liam Al-Mansoor,liam.al-mansoor.26@example-retail.com,Regular,Asia Pacific,2024-05-23
+CUST-1027,Sophia Hernandez,sophia.hernandez.27@example-retail.com,Regular,Europe,2024-12-16
+CUST-1028,Noah Rodriguez,noah.rodriguez.28@example-retail.com,Regular,North America,2023-10-01
+CUST-1029,Emma Brown,emma.brown.29@example-retail.com,Regular,North America,2025-06-12
+CUST-1030,Ethan Lee,ethan.lee.30@example-retail.com,Enterprise,North America,2025-02-07
+CUST-1031,Ava Johnson,ava.johnson.31@example-retail.com,VIP,North America,2024-01-26
+CUST-1032,Mateo Okafor,mateo.okafor.32@example-retail.com,Regular,Europe,2024-08-18
+CUST-1033,Isabella Silva,isabella.silva.33@example-retail.com,Regular,Asia Pacific,2024-01-12
+CUST-1034,Lucas Clark,lucas.clark.34@example-retail.com,Enterprise,North America,2025-01-02
+CUST-1035,Mia Kim,mia.kim.35@example-retail.com,Regular,North America,2024-09-19
+CUST-1036,Kenji Sato,kenji.sato.36@example-retail.com,Regular,North America,2024-02-20
+CUST-1037,Chloe Wright,chloe.wright.37@example-retail.com,Regular,North America,2024-03-22
+CUST-1038,Zara Williams,zara.williams.38@example-retail.com,Regular,Europe,2024-02-06
+CUST-1039,Daniel Garcia,daniel.garcia.39@example-retail.com,Regular,Europe,2025-05-13
+CUST-1040,Priya Martin,priya.martin.40@example-retail.com,New,North America,2023-03-20
+CUST-1041,Henrik Evans,henrik.evans.41@example-retail.com,Regular,Latin America,2024-02-16
+CUST-1042,Fatima Muller,fatima.muller.42@example-retail.com,Regular,Middle East & Africa,2023-08-28
+CUST-1043,Benjamin Anderson,benjamin.anderson.43@example-retail.com,Regular,Asia Pacific,2024-10-25
+CUST-1044,Elena Kowalski,elena.kowalski.44@example-retail.com,New,North America,2023-09-03
+CUST-1045,Marcus Chen,marcus.chen.45@example-retail.com,VIP,Europe,2024-10-11
+CUST-1046,Hannah Tanaka,hannah.tanaka.46@example-retail.com,VIP,Europe,2023-10-03
+CUST-1047,Leo Thompson,leo.thompson.47@example-retail.com,Regular,Latin America,2024-03-19
+CUST-1048,Aarav Patel,aarav.patel.48@example-retail.com,Regular,Europe,2024-10-09
+CUST-1049,Olivia Singh,olivia.singh.49@example-retail.com,Regular,Europe,2024-07-19
+CUST-1050,Liam Al-Mansoor,liam.al-mansoor.50@example-retail.com,Enterprise,Europe,2023-03-17
+CUST-1051,Sophia Hernandez,sophia.hernandez.51@example-retail.com,Regular,Europe,2024-08-17
+CUST-1052,Noah Rodriguez,noah.rodriguez.52@example-retail.com,Regular,North America,2023-05-11
+CUST-1053,Emma Brown,emma.brown.53@example-retail.com,New,North America,2025-06-09
+CUST-1054,Ethan Lee,ethan.lee.54@example-retail.com,Regular,North America,2024-06-06
+CUST-1055,Ava Johnson,ava.johnson.55@example-retail.com,New,North America,2024-01-12
+CUST-1056,Mateo Okafor,mateo.okafor.56@example-retail.com,Enterprise,Asia Pacific,2024-03-10
+CUST-1057,Isabella Silva,isabella.silva.57@example-retail.com,Regular,Europe,2024-02-02
+CUST-1058,Lucas Clark,lucas.clark.58@example-retail.com,Regular,Europe,2025-04-24
+CUST-1059,Mia Kim,mia.kim.59@example-retail.com,Regular,North America,2024-05-05
+CUST-1060,Kenji Sato,kenji.sato.60@example-retail.com,Enterprise,Europe,2024-04-13
+CUST-1061,Chloe Wright,chloe.wright.61@example-retail.com,New,Asia Pacific,2024-05-03
+CUST-1062,Zara Williams,zara.williams.62@example-retail.com,VIP,Europe,2023-05-07
+CUST-1063,Daniel Garcia,daniel.garcia.63@example-retail.com,VIP,Asia Pacific,2023-08-08
+CUST-1064,Priya Martin,priya.martin.64@example-retail.com,Regular,Asia Pacific,2024-08-16
+CUST-1065,Henrik Evans,henrik.evans.65@example-retail.com,New,North America,2025-05-27
+CUST-1066,Fatima Muller,fatima.muller.66@example-retail.com,Regular,North America,2023-07-27
+CUST-1067,Benjamin Anderson,benjamin.anderson.67@example-retail.com,New,Europe,2024-02-19
+CUST-1068,Elena Kowalski,elena.kowalski.68@example-retail.com,New,North America,2024-12-28
+CUST-1069,Marcus Chen,marcus.chen.69@example-retail.com,Regular,North America,2025-03-25
+CUST-1070,Hannah Tanaka,hannah.tanaka.70@example-retail.com,VIP,Latin America,2023-08-19
+CUST-1071,Leo Thompson,leo.thompson.71@example-retail.com,Regular,North America,2025-05-22
+CUST-1072,Aarav Patel,aarav.patel.72@example-retail.com,Regular,Latin America,2025-06-12
+CUST-1073,Olivia Singh,olivia.singh.73@example-retail.com,New,Latin America,2023-04-15
+CUST-1074,Liam Al-Mansoor,liam.al-mansoor.74@example-retail.com,Regular,North America,2024-04-11
+CUST-1075,Sophia Hernandez,sophia.hernandez.75@example-retail.com,Regular,Asia Pacific,2025-03-08
+CUST-1076,Noah Rodriguez,noah.rodriguez.76@example-retail.com,VIP,Asia Pacific,2023-03-27
+CUST-1077,Emma Brown,emma.brown.77@example-retail.com,VIP,Latin America,2023-01-29
+CUST-1078,Ethan Lee,ethan.lee.78@example-retail.com,VIP,Asia Pacific,2023-04-21
+CUST-1079,Ava Johnson,ava.johnson.79@example-retail.com,Regular,North America,2024-10-09
+CUST-1080,Mateo Okafor,mateo.okafor.80@example-retail.com,Regular,North America,2025-02-26
+CUST-1081,Isabella Silva,isabella.silva.81@example-retail.com,New,Asia Pacific,2024-03-25
+CUST-1082,Lucas Clark,lucas.clark.82@example-retail.com,Enterprise,North America,2024-03-26
+CUST-1083,Mia Kim,mia.kim.83@example-retail.com,VIP,North America,2023-01-17
+CUST-1084,Kenji Sato,kenji.sato.84@example-retail.com,Regular,North America,2024-09-01
+CUST-1085,Chloe Wright,chloe.wright.85@example-retail.com,Regular,Asia Pacific,2024-01-11
+CUST-1086,Zara Williams,zara.williams.86@example-retail.com,Regular,Asia Pacific,2023-06-29
+CUST-1087,Daniel Garcia,daniel.garcia.87@example-retail.com,VIP,Asia Pacific,2024-01-26
+CUST-1088,Priya Martin,priya.martin.88@example-retail.com,Regular,Latin America,2023-04-22
+CUST-1089,Henrik Evans,henrik.evans.89@example-retail.com,Regular,North America,2024-04-02
+CUST-1090,Fatima Muller,fatima.muller.90@example-retail.com,VIP,Middle East & Africa,2024-08-19
+CUST-1091,Benjamin Anderson,benjamin.anderson.91@example-retail.com,Enterprise,Latin America,2024-06-21
+CUST-1092,Elena Kowalski,elena.kowalski.92@example-retail.com,VIP,Europe,2024-05-14
+CUST-1093,Marcus Chen,marcus.chen.93@example-retail.com,Regular,North America,2023-01-06
+CUST-1094,Hannah Tanaka,hannah.tanaka.94@example-retail.com,New,Europe,2025-05-19
+CUST-1095,Leo Thompson,leo.thompson.95@example-retail.com,Regular,Asia Pacific,2024-07-24
+CUST-1096,Aarav Patel,aarav.patel.96@example-retail.com,VIP,North America,2024-12-07
+CUST-1097,Olivia Singh,olivia.singh.97@example-retail.com,Regular,Asia Pacific,2024-02-21
+CUST-1098,Liam Al-Mansoor,liam.al-mansoor.98@example-retail.com,Regular,Europe,2023-07-29
+CUST-1099,Sophia Hernandez,sophia.hernandez.99@example-retail.com,Regular,Latin America,2023-09-18
+CUST-1100,Noah Rodriguez,noah.rodriguez.100@example-retail.com,Regular,Europe,2024-01-07
+CUST-1101,Emma Brown,emma.brown.101@example-retail.com,New,Asia Pacific,2023-09-04
+CUST-1102,Ethan Lee,ethan.lee.102@example-retail.com,VIP,North America,2024-02-13
+CUST-1103,Ava Johnson,ava.johnson.103@example-retail.com,New,Asia Pacific,2025-05-13
+CUST-1104,Mateo Okafor,mateo.okafor.104@example-retail.com,Regular,North America,2023-04-05
+CUST-1105,Isabella Silva,isabella.silva.105@example-retail.com,New,North America,2023-10-14
+CUST-1106,Lucas Clark,lucas.clark.106@example-retail.com,New,North America,2023-10-07
+CUST-1107,Mia Kim,mia.kim.107@example-retail.com,VIP,North America,2024-06-03
+CUST-1108,Kenji Sato,kenji.sato.108@example-retail.com,Enterprise,North America,2023-05-19
+CUST-1109,Chloe Wright,chloe.wright.109@example-retail.com,VIP,North America,2025-01-17
+CUST-1110,Zara Williams,zara.williams.110@example-retail.com,Regular,Europe,2023-02-18
+CUST-1111,Daniel Garcia,daniel.garcia.111@example-retail.com,Regular,Europe,2025-06-04
+CUST-1112,Priya Martin,priya.martin.112@example-retail.com,New,Latin America,2024-03-30
+CUST-1113,Henrik Evans,henrik.evans.113@example-retail.com,VIP,North America,2025-03-11
+CUST-1114,Fatima Muller,fatima.muller.114@example-retail.com,Regular,North America,2023-08-02
+CUST-1115,Benjamin Anderson,benjamin.anderson.115@example-retail.com,Enterprise,Europe,2023-01-07
+CUST-1116,Elena Kowalski,elena.kowalski.116@example-retail.com,VIP,Europe,2023-12-03
+CUST-1117,Marcus Chen,marcus.chen.117@example-retail.com,Enterprise,Asia Pacific,2023-12-30
+CUST-1118,Hannah Tanaka,hannah.tanaka.118@example-retail.com,New,North America,2025-04-12
+CUST-1119,Leo Thompson,leo.thompson.119@example-retail.com,New,Latin America,2023-10-16
+CUST-1120,Aarav Patel,aarav.patel.120@example-retail.com,Regular,Asia Pacific,2024-12-22
+CUST-1121,Olivia Singh,olivia.singh.121@example-retail.com,VIP,Asia Pacific,2025-01-13
+CUST-1122,Liam Al-Mansoor,liam.al-mansoor.122@example-retail.com,New,Europe,2024-04-27
+CUST-1123,Sophia Hernandez,sophia.hernandez.123@example-retail.com,Regular,Europe,2024-09-09
+CUST-1124,Noah Rodriguez,noah.rodriguez.124@example-retail.com,VIP,North America,2024-07-29
+CUST-1125,Emma Brown,emma.brown.125@example-retail.com,Regular,Europe,2024-06-27
+CUST-1126,Ethan Lee,ethan.lee.126@example-retail.com,Regular,Europe,2023-07-29
+CUST-1127,Ava Johnson,ava.johnson.127@example-retail.com,Regular,North America,2023-06-14
+CUST-1128,Mateo Okafor,mateo.okafor.128@example-retail.com,New,North America,2024-09-09
+CUST-1129,Isabella Silva,isabella.silva.129@example-retail.com,Regular,Latin America,2024-11-24
+CUST-1130,Lucas Clark,lucas.clark.130@example-retail.com,New,Europe,2023-10-23
+CUST-1131,Mia Kim,mia.kim.131@example-retail.com,New,Asia Pacific,2024-05-12
+CUST-1132,Kenji Sato,kenji.sato.132@example-retail.com,VIP,Europe,2024-04-24
+CUST-1133,Chloe Wright,chloe.wright.133@example-retail.com,VIP,Asia Pacific,2024-06-21
+CUST-1134,Zara Williams,zara.williams.134@example-retail.com,VIP,Latin America,2024-09-17
+CUST-1135,Daniel Garcia,daniel.garcia.135@example-retail.com,Enterprise,Europe,2024-07-13
+CUST-1136,Priya Martin,priya.martin.136@example-retail.com,New,North America,2024-10-15
+CUST-1137,Henrik Evans,henrik.evans.137@example-retail.com,New,North America,2023-06-02
+CUST-1138,Fatima Muller,fatima.muller.138@example-retail.com,Regular,Europe,2024-12-21
+CUST-1139,Benjamin Anderson,benjamin.anderson.139@example-retail.com,New,Asia Pacific,2023-03-23
+CUST-1140,Elena Kowalski,elena.kowalski.140@example-retail.com,Enterprise,Europe,2023-08-17
+CUST-1141,Marcus Chen,marcus.chen.141@example-retail.com,VIP,Europe,2023-04-27
+CUST-1142,Hannah Tanaka,hannah.tanaka.142@example-retail.com,Regular,Europe,2024-05-23
+CUST-1143,Leo Thompson,leo.thompson.143@example-retail.com,Regular,Europe,2025-04-08
+CUST-1144,Aarav Patel,aarav.patel.144@example-retail.com,Regular,Europe,2024-12-20
+CUST-1145,Olivia Singh,olivia.singh.145@example-retail.com,VIP,Latin America,2024-12-08
+CUST-1146,Liam Al-Mansoor,liam.al-mansoor.146@example-retail.com,Regular,North America,2023-04-16
+CUST-1147,Sophia Hernandez,sophia.hernandez.147@example-retail.com,Regular,Europe,2023-07-07
+CUST-1148,Noah Rodriguez,noah.rodriguez.148@example-retail.com,New,North America,2024-08-27
+CUST-1149,Emma Brown,emma.brown.149@example-retail.com,VIP,Asia Pacific,2024-12-16
+CUST-1150,Ethan Lee,ethan.lee.150@example-retail.com,VIP,North America,2023-11-24
+CUST-1151,Ava Johnson,ava.johnson.151@example-retail.com,New,North America,2024-05-14
+CUST-1152,Mateo Okafor,mateo.okafor.152@example-retail.com,Regular,Europe,2024-01-30
+CUST-1153,Isabella Silva,isabella.silva.153@example-retail.com,New,Europe,2023-11-21
+CUST-1154,Lucas Clark,lucas.clark.154@example-retail.com,Regular,Europe,2024-12-03
+CUST-1155,Mia Kim,mia.kim.155@example-retail.com,Regular,Middle East & Africa,2025-01-31
+CUST-1156,Kenji Sato,kenji.sato.156@example-retail.com,New,North America,2025-05-06
+CUST-1157,Chloe Wright,chloe.wright.157@example-retail.com,VIP,Europe,2024-03-06
+CUST-1158,Zara Williams,zara.williams.158@example-retail.com,Enterprise,Asia Pacific,2024-06-13
+CUST-1159,Daniel Garcia,daniel.garcia.159@example-retail.com,New,Europe,2024-01-24
+CUST-1160,Priya Martin,priya.martin.160@example-retail.com,Regular,Europe,2023-09-23
+CUST-1161,Henrik Evans,henrik.evans.161@example-retail.com,New,North America,2024-10-26
+CUST-1162,Fatima Muller,fatima.muller.162@example-retail.com,New,North America,2024-12-04
+CUST-1163,Benjamin Anderson,benjamin.anderson.163@example-retail.com,VIP,Latin America,2024-12-01
+CUST-1164,Elena Kowalski,elena.kowalski.164@example-retail.com,New,North America,2025-01-23
+CUST-1165,Marcus Chen,marcus.chen.165@example-retail.com,Regular,Asia Pacific,2024-07-14
+CUST-1166,Hannah Tanaka,hannah.tanaka.166@example-retail.com,Enterprise,Latin America,2023-03-23
+CUST-1167,Leo Thompson,leo.thompson.167@example-retail.com,VIP,North America,2025-02-07
+CUST-1168,Aarav Patel,aarav.patel.168@example-retail.com,New,North America,2024-11-30
+CUST-1169,Olivia Singh,olivia.singh.169@example-retail.com,Enterprise,Asia Pacific,2023-01-05
+CUST-1170,Liam Al-Mansoor,liam.al-mansoor.170@example-retail.com,Regular,North America,2023-01-05
+CUST-1171,Sophia Hernandez,sophia.hernandez.171@example-retail.com,VIP,Asia Pacific,2023-09-17
+CUST-1172,Noah Rodriguez,noah.rodriguez.172@example-retail.com,New,North America,2025-02-03
+CUST-1173,Emma Brown,emma.brown.173@example-retail.com,Regular,Latin America,2025-01-31
+CUST-1174,Ethan Lee,ethan.lee.174@example-retail.com,Enterprise,Asia Pacific,2024-09-20
+CUST-1175,Ava Johnson,ava.johnson.175@example-retail.com,VIP,North America,2024-09-19
+CUST-1176,Mateo Okafor,mateo.okafor.176@example-retail.com,Regular,Asia Pacific,2024-03-30
+CUST-1177,Isabella Silva,isabella.silva.177@example-retail.com,VIP,Latin America,2025-01-01
+CUST-1178,Lucas Clark,lucas.clark.178@example-retail.com,VIP,North America,2024-10-23
+CUST-1179,Mia Kim,mia.kim.179@example-retail.com,New,Asia Pacific,2024-11-05
+CUST-1180,Kenji Sato,kenji.sato.180@example-retail.com,Regular,North America,2024-07-04
+CUST-1181,Chloe Wright,chloe.wright.181@example-retail.com,New,North America,2024-02-18
+CUST-1182,Zara Williams,zara.williams.182@example-retail.com,Enterprise,North America,2024-09-30
+CUST-1183,Daniel Garcia,daniel.garcia.183@example-retail.com,New,North America,2024-06-16
+CUST-1184,Priya Martin,priya.martin.184@example-retail.com,Regular,Asia Pacific,2024-02-17
+CUST-1185,Henrik Evans,henrik.evans.185@example-retail.com,VIP,Europe,2023-08-12
+CUST-1186,Fatima Muller,fatima.muller.186@example-retail.com,Regular,North America,2025-05-01
+CUST-1187,Benjamin Anderson,benjamin.anderson.187@example-retail.com,Regular,Asia Pacific,2024-02-03
+CUST-1188,Elena Kowalski,elena.kowalski.188@example-retail.com,Regular,North America,2025-04-26
+CUST-1189,Marcus Chen,marcus.chen.189@example-retail.com,Regular,Europe,2023-04-27
+CUST-1190,Hannah Tanaka,hannah.tanaka.190@example-retail.com,VIP,North America,2023-04-18
+CUST-1191,Leo Thompson,leo.thompson.191@example-retail.com,Regular,North America,2024-12-08
+CUST-1192,Aarav Patel,aarav.patel.192@example-retail.com,Regular,Europe,2024-07-03
+CUST-1193,Olivia Singh,olivia.singh.193@example-retail.com,VIP,Europe,2025-05-04
+CUST-1194,Liam Al-Mansoor,liam.al-mansoor.194@example-retail.com,Enterprise,North America,2024-06-13
+CUST-1195,Sophia Hernandez,sophia.hernandez.195@example-retail.com,Regular,Europe,2023-05-14
+CUST-1196,Noah Rodriguez,noah.rodriguez.196@example-retail.com,Regular,Europe,2023-07-23
+CUST-1197,Emma Brown,emma.brown.197@example-retail.com,Regular,Asia Pacific,2024-06-12
+CUST-1198,Ethan Lee,ethan.lee.198@example-retail.com,Regular,North America,2024-08-10
+CUST-1199,Ava Johnson,ava.johnson.199@example-retail.com,Regular,Europe,2024-04-21
+CUST-1200,Mateo Okafor,mateo.okafor.200@example-retail.com,Regular,Europe,2024-07-17
+CUST-1201,Isabella Silva,isabella.silva.201@example-retail.com,New,Asia Pacific,2023-04-26
+CUST-1202,Lucas Clark,lucas.clark.202@example-retail.com,Regular,Europe,2025-04-08
+CUST-1203,Mia Kim,mia.kim.203@example-retail.com,Regular,Asia Pacific,2024-04-12
+CUST-1204,Kenji Sato,kenji.sato.204@example-retail.com,VIP,Europe,2025-01-23
+CUST-1205,Chloe Wright,chloe.wright.205@example-retail.com,New,North America,2025-01-09
+CUST-1206,Zara Williams,zara.williams.206@example-retail.com,Regular,North America,2023-02-20
+CUST-1207,Daniel Garcia,daniel.garcia.207@example-retail.com,Regular,North America,2023-03-01
+CUST-1208,Priya Martin,priya.martin.208@example-retail.com,New,North America,2024-10-30
+CUST-1209,Henrik Evans,henrik.evans.209@example-retail.com,Regular,Latin America,2024-09-30
+CUST-1210,Fatima Muller,fatima.muller.210@example-retail.com,VIP,Europe,2023-05-19
+CUST-1211,Benjamin Anderson,benjamin.anderson.211@example-retail.com,New,Europe,2023-03-10
+CUST-1212,Elena Kowalski,elena.kowalski.212@example-retail.com,Regular,Asia Pacific,2025-06-14
+CUST-1213,Marcus Chen,marcus.chen.213@example-retail.com,Regular,Asia Pacific,2024-11-08
+CUST-1214,Hannah Tanaka,hannah.tanaka.214@example-retail.com,Enterprise,Asia Pacific,2023-12-16
+CUST-1215,Leo Thompson,leo.thompson.215@example-retail.com,Regular,North America,2024-02-25
+CUST-1216,Aarav Patel,aarav.patel.216@example-retail.com,New,North America,2023-05-28
+CUST-1217,Olivia Singh,olivia.singh.217@example-retail.com,Regular,Middle East & Africa,2023-06-30
+CUST-1218,Liam Al-Mansoor,liam.al-mansoor.218@example-retail.com,VIP,Middle East & Africa,2025-01-25
+CUST-1219,Sophia Hernandez,sophia.hernandez.219@example-retail.com,Regular,Europe,2023-10-23
+CUST-1220,Noah Rodriguez,noah.rodriguez.220@example-retail.com,Regular,Asia Pacific,2023-03-14
+CUST-1221,Emma Brown,emma.brown.221@example-retail.com,VIP,Europe,2023-10-03
+CUST-1222,Ethan Lee,ethan.lee.222@example-retail.com,Enterprise,Latin America,2023-06-12
+CUST-1223,Ava Johnson,ava.johnson.223@example-retail.com,VIP,North America,2023-06-24
+CUST-1224,Mateo Okafor,mateo.okafor.224@example-retail.com,Regular,Europe,2024-03-17
+CUST-1225,Isabella Silva,isabella.silva.225@example-retail.com,VIP,North America,2025-01-26
+CUST-1226,Lucas Clark,lucas.clark.226@example-retail.com,Regular,Europe,2025-01-29
+CUST-1227,Mia Kim,mia.kim.227@example-retail.com,Regular,Asia Pacific,2024-07-06
+CUST-1228,Kenji Sato,kenji.sato.228@example-retail.com,Regular,Europe,2023-02-22
+CUST-1229,Chloe Wright,chloe.wright.229@example-retail.com,New,North America,2023-10-25
+CUST-1230,Zara Williams,zara.williams.230@example-retail.com,New,Asia Pacific,2024-03-10
+CUST-1231,Daniel Garcia,daniel.garcia.231@example-retail.com,New,Europe,2023-10-02
+CUST-1232,Priya Martin,priya.martin.232@example-retail.com,Regular,Latin America,2024-06-12
+CUST-1233,Henrik Evans,henrik.evans.233@example-retail.com,Regular,Europe,2024-04-10
+CUST-1234,Fatima Muller,fatima.muller.234@example-retail.com,New,Europe,2023-04-05
+CUST-1235,Benjamin Anderson,benjamin.anderson.235@example-retail.com,VIP,Europe,2023-01-08
+CUST-1236,Elena Kowalski,elena.kowalski.236@example-retail.com,Enterprise,North America,2023-11-01
+CUST-1237,Marcus Chen,marcus.chen.237@example-retail.com,Regular,Latin America,2024-01-14
+CUST-1238,Hannah Tanaka,hannah.tanaka.238@example-retail.com,Enterprise,Europe,2023-10-04
+CUST-1239,Leo Thompson,leo.thompson.239@example-retail.com,Regular,North America,2024-04-18
+CUST-1240,Aarav Patel,aarav.patel.240@example-retail.com,Regular,Middle East & Africa,2024-07-24

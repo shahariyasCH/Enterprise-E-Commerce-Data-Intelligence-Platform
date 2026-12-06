@@ -1,0 +1,23 @@
+product_id,product_name,category,unit_price,unit_cost
+PRD-101,Noise-Cancelling Headphones Pro,Electronics,249.99,130.0
+PRD-102,"4K Ultra-Wide Monitor 34""",Electronics,549.0,320.0
+PRD-103,Wireless Mechanical Keyboard,Electronics,139.5,68.0
+PRD-104,Smart Fitness Watch Series X,Electronics,299.0,155.0
+PRD-105,USB-C Thunderbolt Dock,Electronics,179.0,88.0
+PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,115.0,46.0
+PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,189.0,79.0
+PRD-203,Everyday Performance Chinos,Apparel & Fashion,88.0,34.0
+PRD-204,Leather Minimalist Sneakers,Apparel & Fashion,145.0,58.0
+PRD-301,Precision Espresso Machine,Home & Kitchen,429.0,225.0
+PRD-302,HEPA Smart Air Purifier,Home & Kitchen,219.0,108.0
+PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,129.0,54.0
+PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,95.0,41.0
+PRD-401,Vitamin C Brightening Serum,Beauty & Personal Care,58.0,16.0
+PRD-402,Hydro-Barrier Repair Cream,Beauty & Personal Care,64.0,19.0
+PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,112.0,42.0
+PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,165.0,74.0
+PRD-502,Adjustable Dumbbell Set 50lb,Sports & Outdoors,279.0,145.0
+PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,134.0,56.0
+PRD-601,Ergonomic Mesh Task Chair,Office & Stationery,369.0,185.0
+PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,449.0,240.0
+PRD-603,Fountain Pen & Leather Journal Kit,Office & Stationery,72.0,26.0

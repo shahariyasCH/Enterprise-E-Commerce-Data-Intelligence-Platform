@@ -1,0 +1,287 @@
+{
+  "generated_at": "2026-12-06T08:34:50.201282+00:00",
+  "raw_validation": {
+    "total_rows": 1245,
+    "valid_rows": 1112,
+    "invalid_rows": 133,
+    "success_percentage": 89.32,
+    "rules_evaluated": 7,
+    "rules_passed": 1,
+    "rules_failed": 6,
+    "failed_rules": [
+      {
+        "rule_name": "unique_order_ids",
+        "passed": false,
+        "failed_count": 90,
+        "total_inspected": 1245,
+        "details": "order_id must be non-null and unique",
+        "sample_order_ids": [
+          "ORD-20250856",
+          "ORD-20250356",
+          "ORD-20250324",
+          "ORD-20250391",
+          "ORD-20251109"
+        ]
+      },
+      {
+        "rule_name": "positive_quantities",
+        "passed": false,
+        "failed_count": 8,
+        "total_inspected": 1245,
+        "details": "quantity must be numeric and > 0",
+        "sample_order_ids": [
+          "ORD-20250421",
+          "ORD-20250650",
+          "ORD-20250583",
+          "ORD-20250090",
+          "ORD-20250181"
+        ]
+      },
+      {
+        "rule_name": "valid_order_dates",
+        "passed": false,
+        "failed_count": 14,
+        "total_inspected": 1245,
+        "details": "order_date must be a valid calendar date",
+        "sample_order_ids": [
+          "ORD-20250616",
+          "ORD-20250428",
+          "ORD-20250110",
+          "ORD-20250804",
+          "ORD-20251199"
+        ]
+      },
+      {
+        "rule_name": "non_negative_prices",
+        "passed": false,
+        "failed_count": 4,
+        "total_inspected": 1245,
+        "details": "unit_price and unit_cost must be >= 0",
+        "sample_order_ids": [
+          "ORD-20250006",
+          "ORD-20251069",
+          "ORD-20250268",
+          "ORD-20250189"
+        ]
+      },
+      {
+        "rule_name": "valid_payment_statuses",
+        "passed": false,
+        "failed_count": 10,
+        "total_inspected": 1245,
+        "details": "payment_status must be in ('Paid', 'Pending', 'Refunded', 'Failed')",
+        "sample_order_ids": [
+          "ORD-20250615",
+          "ORD-20250031",
+          "ORD-20250107",
+          "ORD-20250869",
+          "ORD-20250390"
+        ]
+      },
+      {
+        "rule_name": "non_missing_customer_ids",
+        "passed": false,
+        "failed_count": 13,
+        "total_inspected": 1245,
+        "details": "customer_id must not be null or empty",
+        "sample_order_ids": [
+          "ORD-20251028",
+          "ORD-20250514",
+          "ORD-20250185",
+          "ORD-20250112",
+          "ORD-20250866"
+        ]
+      }
+    ],
+    "all_rules": [
+      {
+        "rule_name": "required_columns_present",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 15,
+        "details": "All required columns present",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "unique_order_ids",
+        "passed": false,
+        "failed_count": 90,
+        "total_inspected": 1245,
+        "details": "order_id must be non-null and unique",
+        "sample_order_ids": [
+          "ORD-20250856",
+          "ORD-20250356",
+          "ORD-20250324",
+          "ORD-20250391",
+          "ORD-20251109"
+        ]
+      },
+      {
+        "rule_name": "positive_quantities",
+        "passed": false,
+        "failed_count": 8,
+        "total_inspected": 1245,
+        "details": "quantity must be numeric and > 0",
+        "sample_order_ids": [
+          "ORD-20250421",
+          "ORD-20250650",
+          "ORD-20250583",
+          "ORD-20250090",
+          "ORD-20250181"
+        ]
+      },
+      {
+        "rule_name": "valid_order_dates",
+        "passed": false,
+        "failed_count": 14,
+        "total_inspected": 1245,
+        "details": "order_date must be a valid calendar date",
+        "sample_order_ids": [
+          "ORD-20250616",
+          "ORD-20250428",
+          "ORD-20250110",
+          "ORD-20250804",
+          "ORD-20251199"
+        ]
+      },
+      {
+        "rule_name": "non_negative_prices",
+        "passed": false,
+        "failed_count": 4,
+        "total_inspected": 1245,
+        "details": "unit_price and unit_cost must be >= 0",
+        "sample_order_ids": [
+          "ORD-20250006",
+          "ORD-20251069",
+          "ORD-20250268",
+          "ORD-20250189"
+        ]
+      },
+      {
+        "rule_name": "valid_payment_statuses",
+        "passed": false,
+        "failed_count": 10,
+        "total_inspected": 1245,
+        "details": "payment_status must be in ('Paid', 'Pending', 'Refunded', 'Failed')",
+        "sample_order_ids": [
+          "ORD-20250615",
+          "ORD-20250031",
+          "ORD-20250107",
+          "ORD-20250869",
+          "ORD-20250390"
+        ]
+      },
+      {
+        "rule_name": "non_missing_customer_ids",
+        "passed": false,
+        "failed_count": 13,
+        "total_inspected": 1245,
+        "details": "customer_id must not be null or empty",
+        "sample_order_ids": [
+          "ORD-20251028",
+          "ORD-20250514",
+          "ORD-20250185",
+          "ORD-20250112",
+          "ORD-20250866"
+        ]
+      }
+    ],
+    "engine": "deterministic_expectation_suite",
+    "passed": false
+  },
+  "post_etl_validation": {
+    "total_rows": 1150,
+    "valid_rows": 1150,
+    "invalid_rows": 0,
+    "success_percentage": 100.0,
+    "rules_evaluated": 8,
+    "rules_passed": 8,
+    "rules_failed": 0,
+    "failed_rules": [],
+    "all_rules": [
+      {
+        "rule_name": "required_columns_present",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 15,
+        "details": "All required columns present",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "unique_order_ids",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "order_id must be non-null and unique",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "positive_quantities",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "quantity must be numeric and > 0",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "valid_order_dates",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "order_date must be a valid calendar date",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "non_negative_prices",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "unit_price and unit_cost must be >= 0",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "valid_payment_statuses",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "payment_status must be in ('Paid', 'Pending', 'Refunded', 'Failed')",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "non_missing_customer_ids",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "customer_id must not be null or empty",
+        "sample_order_ids": []
+      },
+      {
+        "rule_name": "valid_sales_calculations",
+        "passed": true,
+        "failed_count": 0,
+        "total_inspected": 1150,
+        "details": "revenue == quantity*unit_price - discount and profit == revenue - total_cost",
+        "sample_order_ids": []
+      }
+    ],
+    "engine": "deterministic_expectation_suite",
+    "passed": true
+  },
+  "cleaning_remediation": {
+    "source_records": 1245,
+    "cleaned_records": 1150,
+    "rejected_records": 95,
+    "duplicate_records": 45,
+    "recovered_customer_names": 18,
+    "standardized_categories": 57,
+    "rejection_breakdown": {
+      "duplicate_order_id": 45,
+      "missing_customer_id": 12,
+      "invalid_order_date": 12,
+      "invalid_payment_status": 10,
+      "invalid_quantity": 8,
+      "invalid_unit_price": 4,
+      "invalid_discount": 4
+    }
+  }
+}

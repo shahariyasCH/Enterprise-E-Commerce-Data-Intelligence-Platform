@@ -1,0 +1,54 @@
+{
+  "run_id": "RUN-20261206T083449Z-2034fe",
+  "started_at": "2026-12-06T08:34:49.928112+00:00",
+  "completed_at": "2026-12-06T08:34:50.912432+00:00",
+  "duration_seconds": 0.984,
+  "source_records": 1245,
+  "processed_records": 1150,
+  "rejected_records": 95,
+  "duplicate_records": 45,
+  "quarantined_in_db": 95,
+  "recovered_customer_names": 18,
+  "standardized_categories": 57,
+  "rejection_breakdown": {
+    "duplicate_order_id": 45,
+    "missing_customer_id": 12,
+    "invalid_order_date": 12,
+    "invalid_payment_status": 10,
+    "invalid_quantity": 8,
+    "invalid_unit_price": 4,
+    "invalid_discount": 4
+  },
+  "quality_score": 100.0,
+  "quality_failures": 0,
+  "raw_quality_score": 89.32,
+  "table_counts": {
+    "customers": 240,
+    "products": 22,
+    "regions": 5,
+    "dim_dates": 552,
+    "orders": 1150,
+    "order_items": 1150,
+    "sales_transactions": 1150
+  },
+  "quality_reports": {
+    "json": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\quality\\reports\\latest_quality_report.json",
+    "markdown": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\quality\\reports\\latest_quality_report.md"
+  },
+  "exports": {
+    "processed_sales": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\data\\processed\\cleaned_ecommerce_sales.csv",
+    "powerbi_fact_sales": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\exports\\powerbi\\fact_sales.csv",
+    "tableau_analytics": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\exports\\tableau\\tableau_ecommerce_analytics.csv",
+    "tableau_monthly_kpis": "C:\\Users\\shaha\\Downloads\\Enterprise E-Commerce Data Intelligence Platform\\exports\\tableau\\tableau_monthly_kpis.csv"
+  },
+  "api_extraction": {
+    "status": "skipped"
+  },
+  "s3_sync": {
+    "status": "skipped",
+    "provider": "aws_s3",
+    "reason": "AWS_S3_BUCKET not configured (local data/raw lake used instead)."
+  },
+  "status": "SUCCESS",
+  "notes": "Loaded 1150 records into SQLite."
+}

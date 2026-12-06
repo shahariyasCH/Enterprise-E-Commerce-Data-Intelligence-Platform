@@ -1,0 +1,6 @@
+region_id,region,country,market_tier
+REG-01,North America,United States,Tier 1
+REG-02,Europe,United Kingdom,Tier 1
+REG-03,Asia Pacific,Singapore,Tier 1
+REG-04,Latin America,Brazil,Tier 2
+REG-05,Middle East & Africa,UAE,Tier 2

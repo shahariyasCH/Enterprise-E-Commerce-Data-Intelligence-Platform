@@ -1,0 +1,96 @@
+order_id,order_date,customer_id,customer_name,product_id,product_name,category,region,sales_channel,quantity,unit_price,unit_cost,discount,payment_status,shipping_status,rejection_reason
+ORD-20250324,2025-08-25,CUST-1077,Emma Brown,PRD-104,Smart Fitness Watch Series X,Electronics,Latin America,Web Store,2,287.88,155.0,86.36,Paid,Shipped,duplicate_order_id
+ORD-20250278,2026-08-04,CUST-1060,Kenji Sato,PRD-104,Smart Fitness Watch Series X,Electronics,North America,Web Store,1,292.84,155.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250610,2026-07-13,CUST-1141,Marcus Chen,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,Europe,Mobile App,1,447.88,240.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20250412,2026-07-26,CUST-1159,Daniel Garcia,PRD-102,"4K Ultra-Wide Monitor 34""",Electronics,North America,Social Commerce,1,572.49,320.0,114.5,Paid,Delivered,duplicate_order_id
+ORD-20250975,2025-02-21,CUST-1083,Mia Kim,PRD-401,Vitamin C Brightening Serum,Beauty,Europe,Marketplace,1,58.64,16.0,0.0,Paid,Processing,duplicate_order_id
+ORD-20250381,2026-06-07,CUST-1182,Zara Williams,PRD-203,Everyday Performance Chinos,Apparel & Fashion,North America,Social Commerce,1,83.61,34.0,4.18,Paid,Delivered,duplicate_order_id
+ORD-20250391,2025-10-08,CUST-1056,Mateo Okafor,PRD-502,Adjustable Dumbbell Set 50lb,Sports & Outdoors,Asia Pacific,Web Store,8,289.31,145.0,347.17,Refunded,Returned,duplicate_order_id
+ORD-20250356,2026-11-15,CUST-1184,Priya Martin,PRD-203,Everyday Performance Chinos,Apparel & Fashion,Asia Pacific,B2B Direct,4,89.85,34.0,17.97,Paid,Delivered,duplicate_order_id
+ORD-20250728,2025-02-23,CUST-1047,Leo Thompson,PRD-101,Noise-Cancelling Headphones Pro,Electronics,Latin America,Web Store,1,254.57,130.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20250322,2026-01-12,CUST-1192,Aarav Patel,PRD-101,Noise-Cancelling Headphones Pro,Electronics,Europe,Social Commerce,2,241.19,130.0,72.36,Paid,Delivered,duplicate_order_id
+ORD-20250071,2026-07-14,CUST-1128,Mateo Okafor,PRD-101,Noise-Cancelling Headphones Pro,Electronics,Asia Pacific,Mobile App,1,258.81,130.0,0.0,Pending,Processing,duplicate_order_id
+ORD-20250050,2026-02-19,CUST-1148,Noah Rodriguez,PRD-105,USB-C Thunderbolt Dock,Electronics,North America,Marketplace,1,173.34,88.0,34.67,Paid,Shipped,duplicate_order_id
+ORD-20250428,invalid-date,CUST-1066,Fatima Muller,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,North America,Web Store,1,463.76,240.0,0.0,Pending,Processing,duplicate_order_id
+ORD-20251179,2025-07-14,CUST-1196,Noah Rodriguez,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,Europe,Web Store,1,440.31,240.0,66.05,Pending,Processing,duplicate_order_id
+ORD-20250693,2026-06-02,CUST-1166,Hannah Tanaka,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,Latin America,Social Commerce,1,438.83,240.0,0.0,Paid,Processing,duplicate_order_id
+ORD-20250440,2026-02-25,CUST-1116,Elena Kowalski,PRD-402,Hydro-Barrier Repair Cream,Beauty & Personal Care,Europe,Mobile App,2,64.3,19.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250866,2026-07-11,,Henrik Evans,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,Latin America,Web Store,1,111.72,46.0,5.59,Paid,Delivered,duplicate_order_id
+ORD-20250059,2025-08-22,CUST-1003,Sophia Hernandez,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Middle East & Africa,Web Store,3,173.07,74.0,0.0,Paid,Processing,duplicate_order_id
+ORD-20250766,2025-01-25,CUST-1133,Chloe Wright,PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,Asia Pacific,Web Store,1,129.29,54.0,6.46,Paid,Delivered,duplicate_order_id
+ORD-20250653,2026-06-13,CUST-1150,Ethan Lee,PRD-402,Hydro-Barrier Repair Cream,Beauty,North America,Web Store,1,66.88,19.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250359,2025-09-16,CUST-1182,Zara Williams,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,North America,Web Store,1,140.69,56.0,7.03,Paid,Delivered,duplicate_order_id
+ORD-20250894,2026-02-04,CUST-1028,Noah Rodriguez,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,North America,Web Store,2,462.55,240.0,46.26,Pending,Processing,duplicate_order_id
+ORD-20250045,2025-07-26,CUST-1165,Marcus Chen,PRD-202,All-Weather Commuter Jacket,fashion,Asia Pacific,Social Commerce,8,192.13,79.0,76.85,Paid,Shipped,duplicate_order_id
+ORD-20250108,2025-09-17,CUST-1113,Henrik Evans,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,North America,Web Store,1,137.95,56.0,6.9,Paid,Shipped,duplicate_order_id
+ORD-20250424,2026-05-17,CUST-1021,Marcus Chen,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,North America,Social Commerce,1,136.19,56.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20250856,2026-04-30,CUST-1097,Olivia Singh,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,Asia Pacific,Web Store,1,112.43,46.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250839,2026-04-14,CUST-1179,Mia Kim,PRD-302,HEPA Smart Air Purifier,home & kitchen,Asia Pacific,Marketplace,1,208.74,108.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250102,2026-08-16,CUST-1090,Fatima Muller,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,Middle East & Africa,Marketplace,1,139.92,56.0,0.0,Pending,Processing,duplicate_order_id
+ORD-20250951,2026-01-20,CUST-1043,Benjamin Anderson,PRD-203,Everyday Performance Chinos,Apparel & Fashion,Asia Pacific,Marketplace,2,89.9,34.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250599,2025-01-01,CUST-1121,Olivia Singh,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Asia Pacific,Marketplace,1,195.81,79.0,0.0,Failed,Cancelled,duplicate_order_id
+ORD-20250677,2025-02-06,CUST-1122,Liam Al-Mansoor,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Europe,Web Store,2,187.03,79.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20250524,2026-01-26,CUST-1182,Zara Williams,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,North America,Web Store,1,97.99,41.0,9.8,Paid,Delivered,duplicate_order_id
+ORD-20250597,2025-02-08,CUST-1189,Marcus Chen,PRD-105,USB-C Thunderbolt Dock,Electronics,Europe,Marketplace,1,178.12,88.0,8.91,Failed,Cancelled,duplicate_order_id
+ORD-20250821,2025-07-24,CUST-1046,Hannah Tanaka,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,Europe,Marketplace,1,91.3,41.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250345,2025-02-09,CUST-1056,Mateo Okafor,PRD-103,Wireless Mechanical Keyboard,Electronics,Asia Pacific,Web Store,2,146.29,68.0,14.63,Paid,Processing,duplicate_order_id
+ORD-20250110,,CUST-1110,Zara Williams,PRD-301,Precision Espresso Machine,Home & Kitchen,Europe,Mobile App,4,421.24,225.0,168.5,Paid,Delivered,duplicate_order_id
+ORD-20250678,2026-01-26,CUST-1125,Emma Brown,PRD-101,Noise-Cancelling Headphones Pro,Electronics,Europe,Marketplace,2,243.68,130.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20251066,2026-05-31,CUST-1059,Mia Kim,PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,North America,Web Store,1,128.39,54.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250363,2025-05-11,CUST-1085,Chloe Wright,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,Asia Pacific,Web Store,1,98.06,41.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20251109,2025-01-06,CUST-1174,Ethan Lee,PRD-402,Hydro-Barrier Repair Cream,Beauty & Personal Care,North America,Mobile App,1,63.05,19.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20251121,2026-09-29,CUST-1138,Fatima Muller,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,Europe,B2B Direct,8,132.99,56.0,0.0,Paid,Shipped,duplicate_order_id
+ORD-20250241,2025-07-02,CUST-1215,Leo Thompson,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,North America,Mobile App,1,111.05,46.0,0.0,Failed,Cancelled,duplicate_order_id
+ORD-20250571,2025-01-13,CUST-1220,Noah Rodriguez,PRD-203,Everyday Performance Chinos,Apparel & Fashion,Asia Pacific,Marketplace,1,84.55,34.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250850,2026-05-09,CUST-1110,Zara Williams,PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,Europe,Social Commerce,1,114.38,42.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20250171,2025-01-17,CUST-1209,Henrik Evans,PRD-302,HEPA Smart Air Purifier,Home & Kitchen,Asia Pacific,Social Commerce,1,209.83,108.0,0.0,Paid,Delivered,duplicate_order_id
+ORD-20251028,2025-09-27,,Olivia Singh,PRD-402,Hydro-Barrier Repair Cream,Beauty & Personal Care,Asia Pacific,Web Store,5,66.31,19.0,0.0,Paid,Delivered,missing_customer_id
+ORD-20250514,2025-11-25,,Leo Thompson,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,North America,Social Commerce,1,113.21,46.0,5.66,Paid,Delivered,missing_customer_id
+ORD-20250185,2026-09-05,,Ethan Lee,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,North America,Web Store,1,189.1,79.0,9.46,Paid,Shipped,missing_customer_id
+ORD-20250112,2026-04-19,,Kenji Sato,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,B2B Direct,5,172.38,74.0,0.0,Paid,Delivered,missing_customer_id
+ORD-20250866,2026-07-11,,Henrik Evans,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,Latin America,Web Store,1,111.72,46.0,5.59,Paid,Delivered,missing_customer_id
+ORD-20250799,2026-10-09,,Ava Johnson,PRD-101,Noise-Cancelling Headphones Pro,Electronics,Asia Pacific,Web Store,1,261.69,130.0,0.0,Paid,Delivered,missing_customer_id
+ORD-20250654,2026-04-23,,Priya Martin,PRD-302,HEPA Smart Air Purifier,Home & Kitchen,Latin America,Mobile App,2,225.92,108.0,67.78,Paid,Delivered,missing_customer_id
+ORD-20250828,2026-01-13,,Olivia Singh,PRD-603,Fountain Pen & Leather Journal Kit,Office & Stationery,Latin America,Mobile App,1,74.92,26.0,7.49,Paid,Delivered,missing_customer_id
+ORD-20250626,2026-09-12,,Henrik Evans,PRD-204,Leather Minimalist Sneakers,Apparel & Fashion,Latin America,Marketplace,2,150.76,58.0,15.08,Paid,Delivered,missing_customer_id
+ORD-20250798,2026-01-26,,Elena Kowalski,PRD-103,Wireless Mechanical Keyboard,Electronics,North America,Mobile App,1,144.65,68.0,28.93,Paid,Delivered,missing_customer_id
+ORD-20251065,2026-07-16,,Noah Rodriguez,PRD-601,Ergonomic Mesh Task Chair,Office & Stationery,Asia Pacific,Web Store,2,366.73,185.0,73.35,Paid,Delivered,missing_customer_id
+ORD-20251096,2025-05-27,,Chloe Wright,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Europe,Marketplace,8,197.35,79.0,236.82,Paid,Delivered,missing_customer_id
+ORD-20250616,,CUST-1020,Elena Kowalski,PRD-603,Fountain Pen & Leather Journal Kit,Office & Stationery,Europe,Web Store,2,70.99,26.0,0.0,Paid,Shipped,invalid_order_date
+ORD-20250428,,CUST-1066,Fatima Muller,PRD-602,Dual-Motor Standing Desk Frame,Office & Stationery,North America,Web Store,1,463.76,240.0,0.0,Pending,Processing,invalid_order_date
+ORD-20250110,,CUST-1110,Zara Williams,PRD-301,Precision Espresso Machine,Home & Kitchen,Europe,Mobile App,4,421.24,225.0,168.5,Paid,Delivered,invalid_order_date
+ORD-20250804,,CUST-1022,Hannah Tanaka,PRD-503,Insulated Alpine Backpack 30L,Sports & Outdoors,North America,Social Commerce,3,134.49,56.0,40.35,Paid,Delivered,invalid_order_date
+ORD-20251199,,CUST-1220,Noah Rodriguez,PRD-603,Fountain Pen & Leather Journal Kit,Office & Stationery,Asia Pacific,Mobile App,1,69.98,26.0,0.0,Paid,Delivered,invalid_order_date
+ORD-20250072,,CUST-1072,Aarav Patel,PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,Latin America,Web Store,3,108.5,42.0,0.0,Paid,Delivered,invalid_order_date
+ORD-20250126,,CUST-1057,Isabella Silva,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,Marketplace,3,159.12,74.0,71.6,Paid,Delivered,invalid_order_date
+ORD-20250901,,CUST-1032,Mateo Okafor,PRD-104,Smart Fitness Watch Series X,Electronics,Europe,Marketplace,2,290.04,155.0,58.01,Paid,Delivered,invalid_order_date
+ORD-20250342,,CUST-1203,Mia Kim,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,Asia Pacific,Marketplace,1,91.89,41.0,18.38,Paid,Shipped,invalid_order_date
+ORD-20250504,,CUST-1068,Elena Kowalski,PRD-105,USB-C Thunderbolt Dock,ELECTRONICS,North America,B2B Direct,8,181.2,88.0,144.96,Paid,Delivered,invalid_order_date
+ORD-20250881,,CUST-1045,Marcus Chen,PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,North America,Marketplace,1,127.88,54.0,0.0,Failed,Cancelled,invalid_order_date
+ORD-20250456,,CUST-1170,Liam Al-Mansoor,PRD-201,Merino Wool Crewneck Sweater,Apparel & Fashion,North America,Marketplace,2,120.59,46.0,12.06,Pending,Processing,invalid_order_date
+ORD-20250421,2025-10-31 00:00:00,CUST-1020,Elena Kowalski,PRD-502,Adjustable Dumbbell Set 50lb,Sports & Outdoors,Asia Pacific,Marketplace,,274.09,145.0,0.0,Paid,Delivered,invalid_quantity
+ORD-20250650,2025-03-01 00:00:00,CUST-1019,Benjamin Anderson,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Asia Pacific,Web Store,-4.0,185.42,79.0,9.27,Paid,Delivered,invalid_quantity
+ORD-20250583,2026-03-06 00:00:00,CUST-1209,Henrik Evans,PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,Latin America,Web Store,-4.0,114.79,42.0,11.48,Paid,Shipped,invalid_quantity
+ORD-20250090,2026-11-26 00:00:00,CUST-1108,Kenji Sato,PRD-401,Vitamin C Brightening Serum,Beauty & Personal Care,North America,Web Store,-3.0,55.21,16.0,8.28,Paid,Shipped,invalid_quantity
+ORD-20250181,2025-05-15 00:00:00,CUST-1192,Aarav Patel,PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,Europe,Web Store,,124.29,54.0,18.64,Paid,Delivered,invalid_quantity
+ORD-20251139,2026-02-28 00:00:00,CUST-1189,Marcus Chen,PRD-301,Precision Espresso Machine,Home & Kitchen,Europe,Mobile App,-4.0,419.68,225.0,0.0,Paid,Processing,invalid_quantity
+ORD-20251015,2025-02-02 00:00:00,CUST-1017,Henrik Evans,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,Europe,Mobile App,,98.48,41.0,4.92,Paid,Delivered,invalid_quantity
+ORD-20250749,2025-06-13 00:00:00,CUST-1073,Olivia Singh,PRD-203,Everyday Performance Chinos,Apparel & Fashion,Latin America,Mobile App,,88.56,34.0,8.86,Paid,Delivered,invalid_quantity
+ORD-20250006,2025-04-01 00:00:00,CUST-1105,Isabella Silva,PRD-502,Adjustable Dumbbell Set 50lb,Sports & Outdoors,North America,Web Store,2.0,-53.11,145.0,0.0,Paid,Shipped,invalid_unit_price
+ORD-20251069,2026-04-30 00:00:00,CUST-1106,Lucas Clark,PRD-105,USB-C Thunderbolt Dock,Electronics,North America,Web Store,4.0,-36.32,88.0,0.0,Paid,Delivered,invalid_unit_price
+ORD-20250268,2025-05-22 00:00:00,CUST-1150,Ethan Lee,PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,North America,Mobile App,2.0,-25.35,42.0,11.24,Paid,Delivered,invalid_unit_price
+ORD-20250189,2026-10-25 00:00:00,CUST-1006,Ethan Lee,PRD-302,HEPA Smart Air Purifier,HOME & KITCHEN,Asia Pacific,Marketplace,1.0,-87.56,108.0,0.0,Pending,Processing,invalid_unit_price
+ORD-20250098,2025-09-21 00:00:00,CUST-1048,Aarav Patel,PRD-103,Wireless Mechanical Keyboard,Electronics,North America,Marketplace,1.0,135.12,68.0,99999.99,Paid,Delivered,invalid_discount
+ORD-20250802,2026-05-29 00:00:00,CUST-1115,Benjamin Anderson,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,Europe,Web Store,1.0,99.3,41.0,99999.99,Paid,Delivered,invalid_discount
+ORD-20250375,2026-06-17 00:00:00,CUST-1046,Hannah Tanaka,PRD-102,"4K Ultra-Wide Monitor 34""",Electronics,North America,Web Store,2.0,563.08,320.0,99999.99,Paid,Delivered,invalid_discount
+ORD-20250379,2025-05-01 00:00:00,CUST-1224,Mateo Okafor,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Europe,Marketplace,1.0,192.78,79.0,99999.99,Paid,Delivered,invalid_discount
+ORD-20250615,2026-10-22 00:00:00,CUST-1044,Elena Kowalski,PRD-304,Variable Temp Gooseneck Kettle,Home & Kitchen,North America,Web Store,2.0,93.82,41.0,9.38,Chargeback?,Delivered,invalid_payment_status
+ORD-20250031,2026-07-09 00:00:00,CUST-1205,Chloe Wright,PRD-303,Cast Iron Dutch Oven 6Qt,Home & Kitchen,North America,Web Store,1.0,129.92,54.0,0.0,,Delivered,invalid_payment_status
+ORD-20250107,2025-04-25 00:00:00,CUST-1220,Noah Rodriguez,PRD-401,Vitamin C Brightening Serum,Beauty & Personal Care,Asia Pacific,Mobile App,1.0,56.19,16.0,11.24,Unknown,Delivered,invalid_payment_status
+ORD-20250869,2026-09-12 00:00:00,CUST-1170,Liam Al-Mansoor,PRD-104,Smart Fitness Watch Series X,electronics,North America,Web Store,2.0,288.86,155.0,57.77,Err_Timeout,Shipped,invalid_payment_status
+ORD-20250390,2026-03-14 00:00:00,CUST-1191,Leo Thompson,PRD-401,Vitamin C Brightening Serum,Beauty & Personal Care,Asia Pacific,Marketplace,1.0,57.91,16.0,5.79,,Shipped,invalid_payment_status
+ORD-20250170,2026-09-10 00:00:00,CUST-1004,Noah Rodriguez,PRD-301,Precision Espresso Machine,Home & Kitchen,North America,Web Store,1.0,440.29,225.0,66.04,Unknown,Delivered,invalid_payment_status
+ORD-20250420,2026-04-02 00:00:00,CUST-1122,Liam Al-Mansoor,PRD-202,All-Weather Commuter Jacket,Apparel & Fashion,Europe,Web Store,2.0,183.71,79.0,36.74,Err_Timeout,Delivered,invalid_payment_status
+ORD-20250501,2025-12-20 00:00:00,CUST-1210,Fatima Muller,PRD-302,HEPA Smart Air Purifier,Home & Kitchen,Europe,Marketplace,1.0,229.47,108.0,0.0,Err_Timeout,Delivered,invalid_payment_status
+ORD-20250820,2026-03-11 00:00:00,CUST-1012,Kenji Sato,PRD-601,Ergonomic Mesh Task Chair,Office & Stationery,North America,Marketplace,1.0,352.73,185.0,0.0,Chargeback?,Delivered,invalid_payment_status
+ORD-20250857,2025-01-31 00:00:00,CUST-1169,Olivia Singh,PRD-403,Sonic Facial Cleansing Brush,Beauty & Personal Care,Asia Pacific,Mobile App,1.0,115.27,42.0,0.0,Unknown,Shipped,invalid_payment_status

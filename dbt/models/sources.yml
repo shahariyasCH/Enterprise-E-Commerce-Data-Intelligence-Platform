@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw_ecommerce
+    database: ECOMMERCE_DB
+    schema: RAW
+    description: "Raw e-commerce sales transactions ingested from CSV, API, and synthetic pipelines."
+    tables:
+      - name: raw_ecommerce_sales
+        description: "Raw uncleaned order line records."
+      - name: customers
+        description: "Customer master reference data."
+      - name: products
+        description: "Product catalog reference data."

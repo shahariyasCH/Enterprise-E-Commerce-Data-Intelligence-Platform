@@ -1,0 +1,44 @@
+services:
+  ecommerce-bi:
+    build: .
+    container_name: ecommerce_bi_dashboard
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env.example
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+      - ./quality/reports:/app/quality/reports
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: ecommerce_postgres
+    profiles: ["enterprise"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ecommerce_db}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  airflow:
+    image: apache/airflow:2.10.2-python3.12
+    container_name: ecommerce_airflow
+    profiles: ["orchestration"]
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      PYTHONPATH: /opt/airflow/project
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./:/opt/airflow/project
+      - ./orchestration/airflow/dags:/opt/airflow/dags
+    command: standalone
+
+volumes:
+  postgres_data:

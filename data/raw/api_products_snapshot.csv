@@ -1,0 +1,21 @@
+api_product_id,product_name,category,unit_price,unit_cost,source,fetched_at
+API-1,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",Men'S Clothing,109.95,60.47,rest_api,2026-12-06T08:19:27.768350+00:00
+API-2,Mens Casual Premium Slim Fit T-Shirts ,Men'S Clothing,22.3,12.27,rest_api,2026-12-06T08:19:27.768350+00:00
+API-3,Mens Cotton Jacket,Men'S Clothing,55.99,30.79,rest_api,2026-12-06T08:19:27.768350+00:00
+API-4,Mens Casual Slim Fit,Men'S Clothing,15.99,8.79,rest_api,2026-12-06T08:19:27.768350+00:00
+API-5,John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet,Jewelery,695.0,382.25,rest_api,2026-12-06T08:19:27.768350+00:00
+API-6,Solid Gold Petite Micropave ,Jewelery,168.0,92.4,rest_api,2026-12-06T08:19:27.768350+00:00
+API-7,White Gold Plated Princess,Jewelery,9.99,5.49,rest_api,2026-12-06T08:19:27.768350+00:00
+API-8,Pierced Owl Rose Gold Plated Stainless Steel Double,Jewelery,10.99,6.04,rest_api,2026-12-06T08:19:27.768350+00:00
+API-9,WD 2TB Elements Portable External Hard Drive - USB 3.0 ,Electronics,64.0,35.2,rest_api,2026-12-06T08:19:27.768350+00:00
+API-10,SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s,Electronics,109.0,59.95,rest_api,2026-12-06T08:19:27.768350+00:00
+API-11,Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5,Electronics,109.0,59.95,rest_api,2026-12-06T08:19:27.768350+00:00
+API-12,WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive,Electronics,114.0,62.7,rest_api,2026-12-06T08:19:27.768350+00:00
+API-13,Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin,Electronics,599.0,329.45,rest_api,2026-12-06T08:19:27.768350+00:00
+API-14,Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ,Electronics,999.99,549.99,rest_api,2026-12-06T08:19:27.768350+00:00
+API-15,BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats,Women'S Clothing,56.99,31.34,rest_api,2026-12-06T08:19:27.768350+00:00
+API-16,Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket,Women'S Clothing,29.95,16.47,rest_api,2026-12-06T08:19:27.768350+00:00
+API-17,Rain Jacket Women Windbreaker Striped Climbing Raincoats,Women'S Clothing,39.99,21.99,rest_api,2026-12-06T08:19:27.768350+00:00
+API-18,MBJ Women's Solid Short Sleeve Boat Neck V ,Women'S Clothing,9.85,5.42,rest_api,2026-12-06T08:19:27.768350+00:00
+API-19,Opna Women's Short Sleeve Moisture,Women'S Clothing,7.95,4.37,rest_api,2026-12-06T08:19:27.768350+00:00
+API-20,DANVOUY Womens T Shirt Casual Cotton Short,Women'S Clothing,12.99,7.14,rest_api,2026-12-06T08:19:27.768350+00:00

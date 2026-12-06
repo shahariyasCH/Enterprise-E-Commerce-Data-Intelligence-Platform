@@ -1,0 +1,1414 @@
+{
+  "01_overall_revenue_profit": [
+    {
+      "total_orders": 1150,
+      "total_customers": 239,
+      "total_units_sold": 2470,
+      "gross_revenue": 501233.25,
+      "total_discounts": 24839.01,
+      "total_revenue": 476394.24,
+      "total_cost": 243676.0,
+      "total_profit": 232718.24,
+      "overall_profit_margin_pct": 48.85,
+      "average_order_value": 414.26
+    }
+  ],
+  "02_monthly_revenue": [
+    {
+      "year_month": "2025-01",
+      "order_year": 2025,
+      "order_month": 1,
+      "total_orders": 51,
+      "units_sold": 98,
+      "monthly_revenue": 15687.43,
+      "monthly_cost": 7818.0,
+      "monthly_profit": 7869.43,
+      "profit_margin_pct": 50.16
+    },
+    {
+      "year_month": "2025-02",
+      "order_year": 2025,
+      "order_month": 2,
+      "total_orders": 38,
+      "units_sold": 84,
+      "monthly_revenue": 20626.82,
+      "monthly_cost": 11167.0,
+      "monthly_profit": 9459.82,
+      "profit_margin_pct": 45.86
+    },
+    {
+      "year_month": "2025-03",
+      "order_year": 2025,
+      "order_month": 3,
+      "total_orders": 31,
+      "units_sold": 86,
+      "monthly_revenue": 16357.01,
+      "monthly_cost": 8602.0,
+      "monthly_profit": 7755.01,
+      "profit_margin_pct": 47.41
+    },
+    {
+      "year_month": "2025-04",
+      "order_year": 2025,
+      "order_month": 4,
+      "total_orders": 34,
+      "units_sold": 58,
+      "monthly_revenue": 10153.94,
+      "monthly_cost": 5245.0,
+      "monthly_profit": 4908.94,
+      "profit_margin_pct": 48.35
+    },
+    {
+      "year_month": "2025-05",
+      "order_year": 2025,
+      "order_month": 5,
+      "total_orders": 41,
+      "units_sold": 81,
+      "monthly_revenue": 18313.56,
+      "monthly_cost": 9184.0,
+      "monthly_profit": 9129.56,
+      "profit_margin_pct": 49.85
+    },
+    {
+      "year_month": "2025-06",
+      "order_year": 2025,
+      "order_month": 6,
+      "total_orders": 48,
+      "units_sold": 126,
+      "monthly_revenue": 34319.98,
+      "monthly_cost": 18681.0,
+      "monthly_profit": 15638.98,
+      "profit_margin_pct": 45.57
+    },
+    {
+      "year_month": "2025-07",
+      "order_year": 2025,
+      "order_month": 7,
+      "total_orders": 50,
+      "units_sold": 110,
+      "monthly_revenue": 17750.22,
+      "monthly_cost": 8752.0,
+      "monthly_profit": 8998.22,
+      "profit_margin_pct": 50.69
+    },
+    {
+      "year_month": "2025-08",
+      "order_year": 2025,
+      "order_month": 8,
+      "total_orders": 50,
+      "units_sold": 93,
+      "monthly_revenue": 17481.39,
+      "monthly_cost": 9044.0,
+      "monthly_profit": 8437.39,
+      "profit_margin_pct": 48.26
+    },
+    {
+      "year_month": "2025-09",
+      "order_year": 2025,
+      "order_month": 9,
+      "total_orders": 50,
+      "units_sold": 131,
+      "monthly_revenue": 16374.07,
+      "monthly_cost": 7334.0,
+      "monthly_profit": 9040.07,
+      "profit_margin_pct": 55.21
+    },
+    {
+      "year_month": "2025-10",
+      "order_year": 2025,
+      "order_month": 10,
+      "total_orders": 47,
+      "units_sold": 108,
+      "monthly_revenue": 20264.44,
+      "monthly_cost": 10570.0,
+      "monthly_profit": 9694.44,
+      "profit_margin_pct": 47.84
+    },
+    {
+      "year_month": "2025-11",
+      "order_year": 2025,
+      "order_month": 11,
+      "total_orders": 46,
+      "units_sold": 102,
+      "monthly_revenue": 19204.61,
+      "monthly_cost": 9848.0,
+      "monthly_profit": 9356.61,
+      "profit_margin_pct": 48.72
+    },
+    {
+      "year_month": "2025-12",
+      "order_year": 2025,
+      "order_month": 12,
+      "total_orders": 43,
+      "units_sold": 102,
+      "monthly_revenue": 22488.8,
+      "monthly_cost": 11821.0,
+      "monthly_profit": 10667.8,
+      "profit_margin_pct": 47.44
+    },
+    {
+      "year_month": "2026-01",
+      "order_year": 2026,
+      "order_month": 1,
+      "total_orders": 62,
+      "units_sold": 122,
+      "monthly_revenue": 24076.9,
+      "monthly_cost": 12490.0,
+      "monthly_profit": 11586.9,
+      "profit_margin_pct": 48.12
+    },
+    {
+      "year_month": "2026-02",
+      "order_year": 2026,
+      "order_month": 2,
+      "total_orders": 61,
+      "units_sold": 116,
+      "monthly_revenue": 22129.37,
+      "monthly_cost": 11262.0,
+      "monthly_profit": 10867.37,
+      "profit_margin_pct": 49.11
+    },
+    {
+      "year_month": "2026-03",
+      "order_year": 2026,
+      "order_month": 3,
+      "total_orders": 59,
+      "units_sold": 115,
+      "monthly_revenue": 22423.07,
+      "monthly_cost": 11320.0,
+      "monthly_profit": 11103.07,
+      "profit_margin_pct": 49.52
+    },
+    {
+      "year_month": "2026-04",
+      "order_year": 2026,
+      "order_month": 4,
+      "total_orders": 50,
+      "units_sold": 103,
+      "monthly_revenue": 19583.54,
+      "monthly_cost": 9755.0,
+      "monthly_profit": 9828.54,
+      "profit_margin_pct": 50.19
+    },
+    {
+      "year_month": "2026-05",
+      "order_year": 2026,
+      "order_month": 5,
+      "total_orders": 55,
+      "units_sold": 100,
+      "monthly_revenue": 21877.68,
+      "monthly_cost": 11170.0,
+      "monthly_profit": 10707.68,
+      "profit_margin_pct": 48.94
+    },
+    {
+      "year_month": "2026-06",
+      "order_year": 2026,
+      "order_month": 6,
+      "total_orders": 60,
+      "units_sold": 135,
+      "monthly_revenue": 24712.64,
+      "monthly_cost": 12515.0,
+      "monthly_profit": 12197.64,
+      "profit_margin_pct": 49.36
+    },
+    {
+      "year_month": "2026-07",
+      "order_year": 2026,
+      "order_month": 7,
+      "total_orders": 50,
+      "units_sold": 116,
+      "monthly_revenue": 23085.06,
+      "monthly_cost": 12281.0,
+      "monthly_profit": 10804.06,
+      "profit_margin_pct": 46.8
+    },
+    {
+      "year_month": "2026-08",
+      "order_year": 2026,
+      "order_month": 8,
+      "total_orders": 73,
+      "units_sold": 131,
+      "monthly_revenue": 28340.27,
+      "monthly_cost": 14665.0,
+      "monthly_profit": 13675.27,
+      "profit_margin_pct": 48.25
+    },
+    {
+      "year_month": "2026-09",
+      "order_year": 2026,
+      "order_month": 9,
+      "total_orders": 47,
+      "units_sold": 129,
+      "monthly_revenue": 23201.28,
+      "monthly_cost": 11252.0,
+      "monthly_profit": 11949.28,
+      "profit_margin_pct": 51.5
+    },
+    {
+      "year_month": "2026-10",
+      "order_year": 2026,
+      "order_month": 10,
+      "total_orders": 51,
+      "units_sold": 110,
+      "monthly_revenue": 20318.94,
+      "monthly_cost": 10086.0,
+      "monthly_profit": 10232.94,
+      "profit_margin_pct": 50.36
+    },
+    {
+      "year_month": "2026-11",
+      "order_year": 2026,
+      "order_month": 11,
+      "total_orders": 53,
+      "units_sold": 114,
+      "monthly_revenue": 17623.22,
+      "monthly_cost": 8814.0,
+      "monthly_profit": 8809.22,
+      "profit_margin_pct": 49.99
+    }
+  ],
+  "03_top_selling_products": [
+    {
+      "product_id": "PRD-301",
+      "product_name": "Precision Espresso Machine",
+      "category": "Home & Kitchen",
+      "order_count": 55,
+      "units_sold": 134,
+      "total_revenue": 53411.17,
+      "total_profit": 23261.17,
+      "profit_margin_pct": 43.55
+    },
+    {
+      "product_id": "PRD-102",
+      "product_name": "4K Ultra-Wide Monitor 34\"",
+      "category": "Electronics",
+      "order_count": 36,
+      "units_sold": 100,
+      "total_revenue": 52754.4,
+      "total_profit": 20754.4,
+      "profit_margin_pct": 39.34
+    },
+    {
+      "product_id": "PRD-104",
+      "product_name": "Smart Fitness Watch Series X",
+      "category": "Electronics",
+      "order_count": 75,
+      "units_sold": 151,
+      "total_revenue": 42296.47,
+      "total_profit": 18891.47,
+      "profit_margin_pct": 44.66
+    },
+    {
+      "product_id": "PRD-602",
+      "product_name": "Dual-Motor Standing Desk Frame",
+      "category": "Office & Stationery",
+      "order_count": 52,
+      "units_sold": 95,
+      "total_revenue": 40419.53,
+      "total_profit": 17619.53,
+      "profit_margin_pct": 43.59
+    },
+    {
+      "product_id": "PRD-601",
+      "product_name": "Ergonomic Mesh Task Chair",
+      "category": "Office & Stationery",
+      "order_count": 48,
+      "units_sold": 108,
+      "total_revenue": 38055.47,
+      "total_profit": 18075.47,
+      "profit_margin_pct": 47.5
+    },
+    {
+      "product_id": "PRD-101",
+      "product_name": "Noise-Cancelling Headphones Pro",
+      "category": "Electronics",
+      "order_count": 43,
+      "units_sold": 100,
+      "total_revenue": 23799.12,
+      "total_profit": 10799.12,
+      "profit_margin_pct": 45.38
+    },
+    {
+      "product_id": "PRD-202",
+      "product_name": "All-Weather Commuter Jacket",
+      "category": "Apparel & Fashion",
+      "order_count": 61,
+      "units_sold": 125,
+      "total_revenue": 22885.34,
+      "total_profit": 13010.34,
+      "profit_margin_pct": 56.85
+    },
+    {
+      "product_id": "PRD-502",
+      "product_name": "Adjustable Dumbbell Set 50lb",
+      "category": "Sports & Outdoors",
+      "order_count": 36,
+      "units_sold": 86,
+      "total_revenue": 22487.11,
+      "total_profit": 10017.11,
+      "profit_margin_pct": 44.55
+    },
+    {
+      "product_id": "PRD-302",
+      "product_name": "HEPA Smart Air Purifier",
+      "category": "Home & Kitchen",
+      "order_count": 49,
+      "units_sold": 101,
+      "total_revenue": 21024.45,
+      "total_profit": 10116.45,
+      "profit_margin_pct": 48.12
+    },
+    {
+      "product_id": "PRD-105",
+      "product_name": "USB-C Thunderbolt Dock",
+      "category": "Electronics",
+      "order_count": 52,
+      "units_sold": 112,
+      "total_revenue": 19260.44,
+      "total_profit": 9404.44,
+      "profit_margin_pct": 48.83
+    }
+  ],
+  "04_category_performance": [
+    {
+      "category": "Electronics",
+      "total_orders": 258,
+      "units_sold": 559,
+      "total_revenue": 150601.49,
+      "total_cost": 84789.0,
+      "total_profit": 65812.49,
+      "profit_margin_pct": 43.7,
+      "revenue_share_pct": 31.61
+    },
+    {
+      "category": "Home & Kitchen",
+      "total_orders": 205,
+      "units_sold": 442,
+      "total_revenue": 97415.14,
+      "total_cost": 51157.0,
+      "total_profit": 46258.14,
+      "profit_margin_pct": 47.49,
+      "revenue_share_pct": 20.45
+    },
+    {
+      "category": "Office & Stationery",
+      "total_orders": 153,
+      "units_sold": 331,
+      "total_revenue": 87315.45,
+      "total_cost": 46108.0,
+      "total_profit": 41207.45,
+      "profit_margin_pct": 47.19,
+      "revenue_share_pct": 18.33
+    },
+    {
+      "category": "Apparel & Fashion",
+      "total_orders": 239,
+      "units_sold": 486,
+      "total_revenue": 61935.76,
+      "total_cost": 26241.0,
+      "total_profit": 35694.76,
+      "profit_margin_pct": 57.63,
+      "revenue_share_pct": 13.0
+    },
+    {
+      "category": "Sports & Outdoors",
+      "total_orders": 146,
+      "units_sold": 317,
+      "total_revenue": 55203.97,
+      "total_cost": 27314.0,
+      "total_profit": 27889.97,
+      "profit_margin_pct": 50.52,
+      "revenue_share_pct": 11.59
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "total_orders": 149,
+      "units_sold": 335,
+      "total_revenue": 23922.43,
+      "total_cost": 8067.0,
+      "total_profit": 15855.43,
+      "profit_margin_pct": 66.28,
+      "revenue_share_pct": 5.02
+    }
+  ],
+  "05_regional_sales": [
+    {
+      "region_id": "REG-01",
+      "region": "North America",
+      "total_orders": 435,
+      "active_customers": 124,
+      "units_sold": 949,
+      "total_revenue": 191264.16,
+      "total_profit": 91694.16,
+      "avg_order_value": 439.69,
+      "profit_margin_pct": 47.94
+    },
+    {
+      "region_id": "REG-02",
+      "region": "Europe",
+      "total_orders": 314,
+      "active_customers": 109,
+      "units_sold": 646,
+      "total_revenue": 123227.74,
+      "total_profit": 60899.74,
+      "avg_order_value": 392.45,
+      "profit_margin_pct": 49.42
+    },
+    {
+      "region_id": "REG-03",
+      "region": "Asia Pacific",
+      "total_orders": 263,
+      "active_customers": 86,
+      "units_sold": 560,
+      "total_revenue": 102128.4,
+      "total_profit": 50534.4,
+      "avg_order_value": 388.32,
+      "profit_margin_pct": 49.48
+    },
+    {
+      "region_id": "REG-04",
+      "region": "Latin America",
+      "total_orders": 109,
+      "active_customers": 36,
+      "units_sold": 240,
+      "total_revenue": 47295.76,
+      "total_profit": 23334.76,
+      "avg_order_value": 433.91,
+      "profit_margin_pct": 49.34
+    },
+    {
+      "region_id": "REG-05",
+      "region": "Middle East & Africa",
+      "total_orders": 29,
+      "active_customers": 17,
+      "units_sold": 75,
+      "total_revenue": 12478.18,
+      "total_profit": 6255.18,
+      "avg_order_value": 430.28,
+      "profit_margin_pct": 50.13
+    }
+  ],
+  "06_customer_lifetime_value": [
+    {
+      "customer_id": "CUST-1225",
+      "customer_name": "Isabella Silva",
+      "customer_segment": "VIP",
+      "region": "North America",
+      "total_orders": 8,
+      "total_units": 26,
+      "lifetime_revenue": 6498.69,
+      "lifetime_profit": 2997.69,
+      "avg_order_value": 812.34,
+      "first_order_date": "2025-03-17",
+      "last_order_date": "2026-11-24"
+    },
+    {
+      "customer_id": "CUST-1170",
+      "customer_name": "Liam Al-Mansoor",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 7,
+      "total_units": 21,
+      "lifetime_revenue": 6497.58,
+      "lifetime_profit": 2781.58,
+      "avg_order_value": 928.23,
+      "first_order_date": "2025-03-31",
+      "last_order_date": "2026-05-11"
+    },
+    {
+      "customer_id": "CUST-1186",
+      "customer_name": "Fatima Muller",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 10,
+      "total_units": 28,
+      "lifetime_revenue": 6142.29,
+      "lifetime_profit": 2816.29,
+      "avg_order_value": 614.23,
+      "first_order_date": "2025-03-04",
+      "last_order_date": "2026-10-11"
+    },
+    {
+      "customer_id": "CUST-1056",
+      "customer_name": "Mateo Okafor",
+      "customer_segment": "Enterprise",
+      "region": "Asia Pacific",
+      "total_orders": 7,
+      "total_units": 28,
+      "lifetime_revenue": 5232.15,
+      "lifetime_profit": 2500.15,
+      "avg_order_value": 747.45,
+      "first_order_date": "2025-02-09",
+      "last_order_date": "2026-09-12"
+    },
+    {
+      "customer_id": "CUST-1203",
+      "customer_name": "Mia Kim",
+      "customer_segment": "Regular",
+      "region": "Europe",
+      "total_orders": 2,
+      "total_units": 13,
+      "lifetime_revenue": 5220.97,
+      "lifetime_profit": 2204.97,
+      "avg_order_value": 2610.48,
+      "first_order_date": "2025-12-31",
+      "last_order_date": "2026-10-14"
+    },
+    {
+      "customer_id": "CUST-1146",
+      "customer_name": "Liam Al-Mansoor",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 5,
+      "total_units": 13,
+      "lifetime_revenue": 5108.01,
+      "lifetime_profit": 2205.01,
+      "avg_order_value": 1021.6,
+      "first_order_date": "2025-02-11",
+      "last_order_date": "2026-08-14"
+    },
+    {
+      "customer_id": "CUST-1071",
+      "customer_name": "Leo Thompson",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 5,
+      "total_units": 15,
+      "lifetime_revenue": 4714.51,
+      "lifetime_profit": 2170.51,
+      "avg_order_value": 942.9,
+      "first_order_date": "2025-01-04",
+      "last_order_date": "2026-09-07"
+    },
+    {
+      "customer_id": "CUST-1173",
+      "customer_name": "Emma Brown",
+      "customer_segment": "Regular",
+      "region": "Latin America",
+      "total_orders": 8,
+      "total_units": 19,
+      "lifetime_revenue": 4572.57,
+      "lifetime_profit": 2256.57,
+      "avg_order_value": 571.57,
+      "first_order_date": "2025-07-30",
+      "last_order_date": "2026-10-29"
+    },
+    {
+      "customer_id": "CUST-1096",
+      "customer_name": "Aarav Patel",
+      "customer_segment": "VIP",
+      "region": "North America",
+      "total_orders": 6,
+      "total_units": 24,
+      "lifetime_revenue": 4375.55,
+      "lifetime_profit": 1813.55,
+      "avg_order_value": 729.26,
+      "first_order_date": "2025-01-09",
+      "last_order_date": "2026-11-30"
+    },
+    {
+      "customer_id": "CUST-1161",
+      "customer_name": "Henrik Evans",
+      "customer_segment": "New",
+      "region": "North America",
+      "total_orders": 5,
+      "total_units": 15,
+      "lifetime_revenue": 4345.96,
+      "lifetime_profit": 2026.96,
+      "avg_order_value": 869.19,
+      "first_order_date": "2025-06-18",
+      "last_order_date": "2026-09-12"
+    },
+    {
+      "customer_id": "CUST-1016",
+      "customer_name": "Priya Martin",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 6,
+      "total_units": 15,
+      "lifetime_revenue": 4337.08,
+      "lifetime_profit": 1595.08,
+      "avg_order_value": 722.85,
+      "first_order_date": "2025-04-14",
+      "last_order_date": "2026-07-02"
+    },
+    {
+      "customer_id": "CUST-1214",
+      "customer_name": "Hannah Tanaka",
+      "customer_segment": "Enterprise",
+      "region": "Europe",
+      "total_orders": 1,
+      "total_units": 8,
+      "lifetime_revenue": 4240.32,
+      "lifetime_profit": 1680.32,
+      "avg_order_value": 4240.32,
+      "first_order_date": "2025-06-11",
+      "last_order_date": "2025-06-11"
+    },
+    {
+      "customer_id": "CUST-1137",
+      "customer_name": "Henrik Evans",
+      "customer_segment": "New",
+      "region": "North America",
+      "total_orders": 6,
+      "total_units": 19,
+      "lifetime_revenue": 4216.28,
+      "lifetime_profit": 1760.28,
+      "avg_order_value": 702.71,
+      "first_order_date": "2025-05-18",
+      "last_order_date": "2026-10-12"
+    },
+    {
+      "customer_id": "CUST-1212",
+      "customer_name": "Elena Kowalski",
+      "customer_segment": "Regular",
+      "region": "Asia Pacific",
+      "total_orders": 10,
+      "total_units": 25,
+      "lifetime_revenue": 4171.12,
+      "lifetime_profit": 2080.12,
+      "avg_order_value": 417.11,
+      "first_order_date": "2025-03-09",
+      "last_order_date": "2026-10-12"
+    },
+    {
+      "customer_id": "CUST-1063",
+      "customer_name": "Daniel Garcia",
+      "customer_segment": "VIP",
+      "region": "Asia Pacific",
+      "total_orders": 4,
+      "total_units": 14,
+      "lifetime_revenue": 3950.34,
+      "lifetime_profit": 1696.34,
+      "avg_order_value": 987.58,
+      "first_order_date": "2025-03-17",
+      "last_order_date": "2026-08-03"
+    },
+    {
+      "customer_id": "CUST-1176",
+      "customer_name": "Mateo Okafor",
+      "customer_segment": "Regular",
+      "region": "Asia Pacific",
+      "total_orders": 5,
+      "total_units": 12,
+      "lifetime_revenue": 3896.68,
+      "lifetime_profit": 1725.68,
+      "avg_order_value": 779.34,
+      "first_order_date": "2025-12-16",
+      "last_order_date": "2026-07-07"
+    },
+    {
+      "customer_id": "CUST-1058",
+      "customer_name": "Lucas Clark",
+      "customer_segment": "Regular",
+      "region": "Europe",
+      "total_orders": 6,
+      "total_units": 19,
+      "lifetime_revenue": 3871.43,
+      "lifetime_profit": 1888.43,
+      "avg_order_value": 645.24,
+      "first_order_date": "2025-09-24",
+      "last_order_date": "2026-11-12"
+    },
+    {
+      "customer_id": "CUST-1214",
+      "customer_name": "Hannah Tanaka",
+      "customer_segment": "Enterprise",
+      "region": "Asia Pacific",
+      "total_orders": 6,
+      "total_units": 21,
+      "lifetime_revenue": 3865.13,
+      "lifetime_profit": 1887.13,
+      "avg_order_value": 644.19,
+      "first_order_date": "2025-12-04",
+      "last_order_date": "2026-10-24"
+    },
+    {
+      "customer_id": "CUST-1079",
+      "customer_name": "Ava Johnson",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 4,
+      "total_units": 11,
+      "lifetime_revenue": 3708.78,
+      "lifetime_profit": 1853.78,
+      "avg_order_value": 927.2,
+      "first_order_date": "2025-01-17",
+      "last_order_date": "2025-08-26"
+    },
+    {
+      "customer_id": "CUST-1007",
+      "customer_name": "Ava Johnson",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 4,
+      "total_units": 10,
+      "lifetime_revenue": 3451.84,
+      "lifetime_profit": 1359.84,
+      "avg_order_value": 862.96,
+      "first_order_date": "2026-04-04",
+      "last_order_date": "2026-08-30"
+    },
+    {
+      "customer_id": "CUST-1036",
+      "customer_name": "Kenji Sato",
+      "customer_segment": "Regular",
+      "region": "North America",
+      "total_orders": 7,
+      "total_units": 13,
+      "lifetime_revenue": 3442.8,
+      "lifetime_profit": 1617.8,
+      "avg_order_value": 491.83,
+      "first_order_date": "2025-05-19",
+      "last_order_date": "2026-05-24"
+    },
+    {
+      "customer_id": "CUST-1050",
+      "customer_name": "Liam Al-Mansoor",
+      "customer_segment": "Enterprise",
+      "region": "Europe",
+      "total_orders": 3,
+      "total_units": 8,
+      "lifetime_revenue": 3425.19,
+      "lifetime_profit": 1330.19,
+      "avg_order_value": 1141.73,
+      "first_order_date": "2025-08-27",
+      "last_order_date": "2026-10-10"
+    },
+    {
+      "customer_id": "CUST-1183",
+      "customer_name": "Daniel Garcia",
+      "customer_segment": "New",
+      "region": "North America",
+      "total_orders": 4,
+      "total_units": 14,
+      "lifetime_revenue": 3366.57,
+      "lifetime_profit": 1543.57,
+      "avg_order_value": 841.64,
+      "first_order_date": "2025-01-13",
+      "last_order_date": "2026-05-24"
+    },
+    {
+      "customer_id": "CUST-1229",
+      "customer_name": "Chloe Wright",
+      "customer_segment": "New",
+      "region": "North America",
+      "total_orders": 3,
+      "total_units": 10,
+      "lifetime_revenue": 3312.09,
+      "lifetime_profit": 1459.09,
+      "avg_order_value": 1104.03,
+      "first_order_date": "2025-11-22",
+      "last_order_date": "2026-10-16"
+    },
+    {
+      "customer_id": "CUST-1162",
+      "customer_name": "Fatima Muller",
+      "customer_segment": "New",
+      "region": "North America",
+      "total_orders": 10,
+      "total_units": 18,
+      "lifetime_revenue": 3272.75,
+      "lifetime_profit": 1607.75,
+      "avg_order_value": 327.27,
+      "first_order_date": "2025-05-02",
+      "last_order_date": "2026-09-16"
+    }
+  ],
+  "07_returning_customers": [
+    {
+      "customer_type": "Returning",
+      "customer_count": 226,
+      "total_orders": 1137,
+      "total_revenue": 470588.1,
+      "total_profit": 230011.1,
+      "avg_customer_revenue": 2082.25
+    },
+    {
+      "customer_type": "One-Time / New",
+      "customer_count": 13,
+      "total_orders": 13,
+      "total_revenue": 5806.14,
+      "total_profit": 2707.14,
+      "avg_customer_revenue": 446.63
+    }
+  ],
+  "08_average_order_value": [
+    {
+      "sales_channel": "B2B Direct",
+      "region": "North America",
+      "order_count": 37,
+      "total_revenue": 49263.51,
+      "average_order_value": 1331.45,
+      "min_order_value": 169.1,
+      "max_order_value": 3939.11
+    },
+    {
+      "sales_channel": "B2B Direct",
+      "region": "Europe",
+      "order_count": 26,
+      "total_revenue": 29468.33,
+      "average_order_value": 1133.4,
+      "min_order_value": 182.49,
+      "max_order_value": 4901.4
+    },
+    {
+      "sales_channel": "B2B Direct",
+      "region": "Latin America",
+      "order_count": 7,
+      "total_revenue": 7315.65,
+      "average_order_value": 1045.09,
+      "min_order_value": 253.84,
+      "max_order_value": 2021.53
+    },
+    {
+      "sales_channel": "B2B Direct",
+      "region": "Middle East & Africa",
+      "order_count": 4,
+      "total_revenue": 4106.28,
+      "average_order_value": 1026.57,
+      "min_order_value": 636.72,
+      "max_order_value": 1338.95
+    },
+    {
+      "sales_channel": "B2B Direct",
+      "region": "Asia Pacific",
+      "order_count": 22,
+      "total_revenue": 18097.73,
+      "average_order_value": 822.62,
+      "min_order_value": 240.2,
+      "max_order_value": 1995.52
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "region": "Latin America",
+      "order_count": 7,
+      "total_revenue": 4405.11,
+      "average_order_value": 629.3,
+      "min_order_value": 108.5,
+      "max_order_value": 2237.25
+    },
+    {
+      "sales_channel": "Web Store",
+      "region": "Middle East & Africa",
+      "order_count": 9,
+      "total_revenue": 4624.66,
+      "average_order_value": 513.85,
+      "min_order_value": 91.06,
+      "max_order_value": 2386.32
+    },
+    {
+      "sales_channel": "Mobile App",
+      "region": "Latin America",
+      "order_count": 33,
+      "total_revenue": 16093.06,
+      "average_order_value": 487.67,
+      "min_order_value": 65.72,
+      "max_order_value": 2236.85
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "region": "North America",
+      "order_count": 41,
+      "total_revenue": 17879.52,
+      "average_order_value": 436.09,
+      "min_order_value": 56.15,
+      "max_order_value": 2724.41
+    },
+    {
+      "sales_channel": "Marketplace",
+      "region": "North America",
+      "order_count": 80,
+      "total_revenue": 32760.81,
+      "average_order_value": 409.51,
+      "min_order_value": 46.57,
+      "max_order_value": 1980.9
+    },
+    {
+      "sales_channel": "Marketplace",
+      "region": "Asia Pacific",
+      "order_count": 48,
+      "total_revenue": 18639.53,
+      "average_order_value": 388.32,
+      "min_order_value": 53.77,
+      "max_order_value": 2744.65
+    },
+    {
+      "sales_channel": "Web Store",
+      "region": "Asia Pacific",
+      "order_count": 95,
+      "total_revenue": 33579.5,
+      "average_order_value": 353.47,
+      "min_order_value": 55.52,
+      "max_order_value": 1967.31
+    },
+    {
+      "sales_channel": "Marketplace",
+      "region": "Europe",
+      "order_count": 70,
+      "total_revenue": 24102.42,
+      "average_order_value": 344.32,
+      "min_order_value": 58.37,
+      "max_order_value": 1927.8
+    },
+    {
+      "sales_channel": "Web Store",
+      "region": "North America",
+      "order_count": 178,
+      "total_revenue": 60699.54,
+      "average_order_value": 341.01,
+      "min_order_value": 50.87,
+      "max_order_value": 4438.8
+    },
+    {
+      "sales_channel": "Web Store",
+      "region": "Europe",
+      "order_count": 108,
+      "total_revenue": 36567.61,
+      "average_order_value": 338.59,
+      "min_order_value": 53.95,
+      "max_order_value": 2531.8
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "region": "Asia Pacific",
+      "order_count": 24,
+      "total_revenue": 7902.71,
+      "average_order_value": 329.28,
+      "min_order_value": 106.91,
+      "max_order_value": 1460.19
+    },
+    {
+      "sales_channel": "Web Store",
+      "region": "Latin America",
+      "order_count": 42,
+      "total_revenue": 13721.88,
+      "average_order_value": 326.71,
+      "min_order_value": 58.68,
+      "max_order_value": 1116.85
+    },
+    {
+      "sales_channel": "Mobile App",
+      "region": "Asia Pacific",
+      "order_count": 74,
+      "total_revenue": 23908.93,
+      "average_order_value": 323.09,
+      "min_order_value": 47.14,
+      "max_order_value": 2710.55
+    },
+    {
+      "sales_channel": "Mobile App",
+      "region": "North America",
+      "order_count": 99,
+      "total_revenue": 30660.78,
+      "average_order_value": 309.7,
+      "min_order_value": 56.7,
+      "max_order_value": 3012.4
+    },
+    {
+      "sales_channel": "Mobile App",
+      "region": "Europe",
+      "order_count": 76,
+      "total_revenue": 23448.17,
+      "average_order_value": 308.53,
+      "min_order_value": 56.12,
+      "max_order_value": 2062.8
+    },
+    {
+      "sales_channel": "Marketplace",
+      "region": "Latin America",
+      "order_count": 20,
+      "total_revenue": 5760.06,
+      "average_order_value": 288.0,
+      "min_order_value": 78.22,
+      "max_order_value": 616.9
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "region": "Europe",
+      "order_count": 34,
+      "total_revenue": 9641.21,
+      "average_order_value": 283.56,
+      "min_order_value": 60.76,
+      "max_order_value": 704.08
+    },
+    {
+      "sales_channel": "Mobile App",
+      "region": "Middle East & Africa",
+      "order_count": 7,
+      "total_revenue": 1909.38,
+      "average_order_value": 272.77,
+      "min_order_value": 60.95,
+      "max_order_value": 737.36
+    },
+    {
+      "sales_channel": "Marketplace",
+      "region": "Middle East & Africa",
+      "order_count": 8,
+      "total_revenue": 1734.02,
+      "average_order_value": 216.75,
+      "min_order_value": 60.99,
+      "max_order_value": 488.21
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "region": "Middle East & Africa",
+      "order_count": 1,
+      "total_revenue": 103.84,
+      "average_order_value": 103.84,
+      "min_order_value": 103.84,
+      "max_order_value": 103.84
+    }
+  ],
+  "09_profit_margin": [
+    {
+      "product_id": "PRD-401",
+      "product_name": "Vitamin C Brightening Serum",
+      "category": "Beauty & Personal Care",
+      "total_revenue": 5113.77,
+      "total_cost": 1472.0,
+      "total_profit": 3641.77,
+      "profit_margin_pct": 71.21,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-402",
+      "product_name": "Hydro-Barrier Repair Cream",
+      "category": "Beauty & Personal Care",
+      "total_revenue": 9640.75,
+      "total_cost": 2983.0,
+      "total_profit": 6657.75,
+      "profit_margin_pct": 69.06,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-603",
+      "product_name": "Fountain Pen & Leather Journal Kit",
+      "category": "Office & Stationery",
+      "total_revenue": 8840.45,
+      "total_cost": 3328.0,
+      "total_profit": 5512.45,
+      "profit_margin_pct": 62.35,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-403",
+      "product_name": "Sonic Facial Cleansing Brush",
+      "category": "Beauty & Personal Care",
+      "total_revenue": 9167.91,
+      "total_cost": 3612.0,
+      "total_profit": 5555.91,
+      "profit_margin_pct": 60.6,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-203",
+      "product_name": "Everyday Performance Chinos",
+      "category": "Apparel & Fashion",
+      "total_revenue": 10761.73,
+      "total_cost": 4420.0,
+      "total_profit": 6341.73,
+      "profit_margin_pct": 58.93,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-204",
+      "product_name": "Leather Minimalist Sneakers",
+      "category": "Apparel & Fashion",
+      "total_revenue": 15190.33,
+      "total_cost": 6380.0,
+      "total_profit": 8810.33,
+      "profit_margin_pct": 58.0,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-201",
+      "product_name": "Merino Wool Crewneck Sweater",
+      "category": "Apparel & Fashion",
+      "total_revenue": 13098.36,
+      "total_cost": 5566.0,
+      "total_profit": 7532.36,
+      "profit_margin_pct": 57.51,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-303",
+      "product_name": "Cast Iron Dutch Oven 6Qt",
+      "category": "Home & Kitchen",
+      "total_revenue": 15528.92,
+      "total_cost": 6696.0,
+      "total_profit": 8832.92,
+      "profit_margin_pct": 56.88,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-202",
+      "product_name": "All-Weather Commuter Jacket",
+      "category": "Apparel & Fashion",
+      "total_revenue": 22885.34,
+      "total_cost": 9875.0,
+      "total_profit": 13010.34,
+      "profit_margin_pct": 56.85,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-503",
+      "product_name": "Insulated Alpine Backpack 30L",
+      "category": "Sports & Outdoors",
+      "total_revenue": 16054.48,
+      "total_cost": 7000.0,
+      "total_profit": 9054.48,
+      "profit_margin_pct": 56.4,
+      "margin_tier": "High Margin (>=55%)"
+    },
+    {
+      "product_id": "PRD-304",
+      "product_name": "Variable Temp Gooseneck Kettle",
+      "category": "Home & Kitchen",
+      "total_revenue": 7450.6,
+      "total_cost": 3403.0,
+      "total_profit": 4047.6,
+      "profit_margin_pct": 54.33,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-501",
+      "product_name": "Carbon Trail Running Shoes",
+      "category": "Sports & Outdoors",
+      "total_revenue": 16662.38,
+      "total_cost": 7844.0,
+      "total_profit": 8818.38,
+      "profit_margin_pct": 52.92,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-105",
+      "product_name": "USB-C Thunderbolt Dock",
+      "category": "Electronics",
+      "total_revenue": 19260.44,
+      "total_cost": 9856.0,
+      "total_profit": 9404.44,
+      "profit_margin_pct": 48.83,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-302",
+      "product_name": "HEPA Smart Air Purifier",
+      "category": "Home & Kitchen",
+      "total_revenue": 21024.45,
+      "total_cost": 10908.0,
+      "total_profit": 10116.45,
+      "profit_margin_pct": 48.12,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-103",
+      "product_name": "Wireless Mechanical Keyboard",
+      "category": "Electronics",
+      "total_revenue": 12491.06,
+      "total_cost": 6528.0,
+      "total_profit": 5963.06,
+      "profit_margin_pct": 47.74,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-601",
+      "product_name": "Ergonomic Mesh Task Chair",
+      "category": "Office & Stationery",
+      "total_revenue": 38055.47,
+      "total_cost": 19980.0,
+      "total_profit": 18075.47,
+      "profit_margin_pct": 47.5,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-101",
+      "product_name": "Noise-Cancelling Headphones Pro",
+      "category": "Electronics",
+      "total_revenue": 23799.12,
+      "total_cost": 13000.0,
+      "total_profit": 10799.12,
+      "profit_margin_pct": 45.38,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-104",
+      "product_name": "Smart Fitness Watch Series X",
+      "category": "Electronics",
+      "total_revenue": 42296.47,
+      "total_cost": 23405.0,
+      "total_profit": 18891.47,
+      "profit_margin_pct": 44.66,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-502",
+      "product_name": "Adjustable Dumbbell Set 50lb",
+      "category": "Sports & Outdoors",
+      "total_revenue": 22487.11,
+      "total_cost": 12470.0,
+      "total_profit": 10017.11,
+      "profit_margin_pct": 44.55,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-602",
+      "product_name": "Dual-Motor Standing Desk Frame",
+      "category": "Office & Stationery",
+      "total_revenue": 40419.53,
+      "total_cost": 22800.0,
+      "total_profit": 17619.53,
+      "profit_margin_pct": 43.59,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-301",
+      "product_name": "Precision Espresso Machine",
+      "category": "Home & Kitchen",
+      "total_revenue": 53411.17,
+      "total_cost": 30150.0,
+      "total_profit": 23261.17,
+      "profit_margin_pct": 43.55,
+      "margin_tier": "Healthy Margin (40-55%)"
+    },
+    {
+      "product_id": "PRD-102",
+      "product_name": "4K Ultra-Wide Monitor 34\"",
+      "category": "Electronics",
+      "total_revenue": 52754.4,
+      "total_cost": 32000.0,
+      "total_profit": 20754.4,
+      "profit_margin_pct": 39.34,
+      "margin_tier": "Low Margin (<40%)"
+    }
+  ],
+  "10_sales_channel_performance": [
+    {
+      "sales_channel": "Web Store",
+      "total_orders": 432,
+      "unique_customers": 199,
+      "units_sold": 778,
+      "total_revenue": 149193.19,
+      "total_profit": 72383.19,
+      "avg_order_value": 345.35,
+      "revenue_contribution_pct": 31.32
+    },
+    {
+      "sales_channel": "B2B Direct",
+      "total_orders": 96,
+      "unique_customers": 79,
+      "units_sold": 557,
+      "total_revenue": 108251.5,
+      "total_profit": 52056.5,
+      "avg_order_value": 1127.62,
+      "revenue_contribution_pct": 22.72
+    },
+    {
+      "sales_channel": "Mobile App",
+      "total_orders": 289,
+      "unique_customers": 166,
+      "units_sold": 506,
+      "total_revenue": 96020.32,
+      "total_profit": 47327.32,
+      "avg_order_value": 332.25,
+      "revenue_contribution_pct": 20.16
+    },
+    {
+      "sales_channel": "Marketplace",
+      "total_orders": 226,
+      "unique_customers": 151,
+      "units_sold": 426,
+      "total_revenue": 82996.84,
+      "total_profit": 41124.84,
+      "avg_order_value": 367.24,
+      "revenue_contribution_pct": 17.42
+    },
+    {
+      "sales_channel": "Social Commerce",
+      "total_orders": 107,
+      "unique_customers": 87,
+      "units_sold": 203,
+      "total_revenue": 39932.39,
+      "total_profit": 19826.39,
+      "avg_order_value": 373.2,
+      "revenue_contribution_pct": 8.38
+    }
+  ],
+  "11_discount_analysis": [
+    {
+      "discount_band": "No Discount (0%)",
+      "order_count": 642,
+      "units_sold": 1327,
+      "gross_sales": 269513.61,
+      "total_discount_given": 0.0,
+      "net_revenue": 269513.61,
+      "net_profit": 138221.61,
+      "avg_profit_margin_pct": 51.29
+    },
+    {
+      "discount_band": "Low Discount (1-5%)",
+      "order_count": 178,
+      "units_sold": 401,
+      "gross_sales": 74914.62,
+      "total_discount_given": 3745.75,
+      "net_revenue": 71168.87,
+      "net_profit": 35401.87,
+      "avg_profit_margin_pct": 49.74
+    },
+    {
+      "discount_band": "High Discount (>12%)",
+      "order_count": 167,
+      "units_sold": 369,
+      "gross_sales": 82579.16,
+      "total_discount_given": 13694.15,
+      "net_revenue": 68885.01,
+      "net_profit": 27769.01,
+      "avg_profit_margin_pct": 40.31
+    },
+    {
+      "discount_band": "Medium Discount (6-12%)",
+      "order_count": 163,
+      "units_sold": 373,
+      "gross_sales": 74225.86,
+      "total_discount_given": 7399.11,
+      "net_revenue": 66826.75,
+      "net_profit": 31325.75,
+      "avg_profit_margin_pct": 46.88
+    }
+  ],
+  "12_payment_status_analysis": [
+    {
+      "payment_status": "Paid",
+      "order_count": 965,
+      "order_share_pct": 83.91,
+      "total_revenue": 398823.4,
+      "total_profit": 194434.4,
+      "avg_order_value": 413.29
+    },
+    {
+      "payment_status": "Pending",
+      "order_count": 75,
+      "order_share_pct": 6.52,
+      "total_revenue": 31515.88,
+      "total_profit": 15979.88,
+      "avg_order_value": 420.21
+    },
+    {
+      "payment_status": "Refunded",
+      "order_count": 56,
+      "order_share_pct": 4.87,
+      "total_revenue": 21411.02,
+      "total_profit": 10446.02,
+      "avg_order_value": 382.34
+    },
+    {
+      "payment_status": "Failed",
+      "order_count": 54,
+      "order_share_pct": 4.7,
+      "total_revenue": 24643.94,
+      "total_profit": 11857.94,
+      "avg_order_value": 456.37
+    }
+  ]
+}
